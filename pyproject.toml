@@ -1,0 +1,36 @@
+[project]
+name = "ollama-lora-practice"
+version = "0.1.0"
+description = "Local QLoRA practice project for SEQUORA IntentSpec extraction"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "mlx-lm[train]>=0.31.3,<0.32",
+]
+
+[project.optional-dependencies]
+eval = [
+  "httpx>=0.28,<1",
+  "pydantic>=2.11,<3",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=9,<10",
+  "ruff>=0.14,<0.15",
+]
+hf = [
+  "accelerate>=1.10,<2",
+  "bitsandbytes>=0.50,<1",
+  "peft>=0.18,<1",
+  "torch>=2.7,<3",
+  "transformers>=5.18,<6",
+  "trl>=1.13,<2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
