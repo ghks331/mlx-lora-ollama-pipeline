@@ -1,0 +1,52 @@
+{
+  "dataset_version": "source-v3-compact",
+  "source_objects": 88,
+  "training_examples_after_expansion": 184,
+  "training_splits_after_expansion": {
+    "train": 120,
+    "valid": 32,
+    "test": 32
+  },
+  "formats": {
+    "scenario_objects": 48,
+    "direct_qa_objects": 40
+  },
+  "analysis_families": {
+    "rnaseq": 46,
+    "scrnaseq": 46,
+    "atacseq": 46,
+    "sarek": 46
+  },
+  "source_count": 14,
+  "selection": {
+    "scenario_patterns_retained": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "direct_patterns_retained": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "policy": "retain distinct decision patterns, not surface paraphrases"
+  },
+  "generator_sha256": "f30222ad972867a6610ee00b5c88ccbcf33e7007d6d53174630827cf3e989dc1",
+  "review_status": "requires_domain_review_before_training"
+}

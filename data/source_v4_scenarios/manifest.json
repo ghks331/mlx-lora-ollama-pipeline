@@ -1,0 +1,19 @@
+{
+  "dataset_version": "source-v4-scenarios",
+  "construction": "individually authored, source-backed full scenarios",
+  "counts": {
+    "train": 72,
+    "valid": 12,
+    "test": 12
+  },
+  "analysis_families": {
+    "rnaseq": 24,
+    "scrnaseq": 24,
+    "atacseq": 24,
+    "sarek": 24
+  },
+  "unique_request_texts": 96,
+  "source_count": 14,
+  "generator_sha256": "792ac0483328600d6d8b86710de5093ad7a5328349ffd6d352fbe4a7a8372ee1",
+  "review_status": "requires_domain_review_before_training"
+}

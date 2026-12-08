@@ -1,0 +1,11 @@
+{
+  "prompt_version": "intent-v21",
+  "prompt_sha256": "4cf26e2db4a165b8bdfd8a6ba384c9a512a7359d9890461425e2ceaa0d663723",
+  "counts": {
+    "train": 120,
+    "valid": 32,
+    "test": 32
+  },
+  "note": "Generated files. Review data/source instead of editing data/mlx directly.",
+  "source_dir": "data/source_v3_compact"
+}
