@@ -1,309 +1,112 @@
-# Local QLoRA practice for SEQUORA IntentSpec
+# MLX LoRA → Ollama Pipeline
 
-이 프로젝트는 Apple Silicon에서 로컬 모델과 LoRA adapter로 다음 전체 흐름을
-연습하기 위한 독립 프로젝트다.
+Apple Silicon 노트북 한 대에서 LoRA/QLoRA 학습부터 병합, 양자화, Ollama 배포, 평가까지 끝까지 해 본 프로젝트입니다.
+"같은 메모리라면 큰 모델을 양자화할까, 작은 모델을 그대로 쓸까"와 "LoRA는 어떤 가중치 위에서 학습해야 하나"를 실험으로 확인했습니다.
 
-```text
-별도 학습 데이터 검토
-→ MLX 채팅 데이터 생성
-→ QLoRA 학습
-→ LoRA 어댑터 테스트
-→ 원본과 어댑터 병합
-→ INT4 양자화 및 Ollama 등록
-→ 통합 IntentSpec 평가기로 비교
-```
+> 사례: 자연어 분석 요청을 JSON(`IntentSpec`)으로 바꾸는 작업. 생명과학 분석 에이전트 **SEQUORA**의 의도 해석 단계를 작은 로컬 모델로 대체할 수 있는지 보려고 시작했습니다.
+> 프롬프트 기반 평가는 [llm-structured-extraction-eval](https://github.com/ghks331/llm-structured-extraction-eval)에 있습니다.
 
-`Qwen3-0.6B`의 점수는 운영 모델 선택에 사용하지 않는다. 여기서 확인할 것은
-학습부터 Ollama 배포까지 기술적인 흐름이 끝까지 동작하는지다.
-
-## 통합 구조
-
-- SEQUORA 저장소를 수정하지 않는다.
-- 별도 평가 프로젝트 `ollama_intent_eval`에서 필요한 평가 계약·케이스·채점
-  기능만 이 저장소에 통합했다. 상세한 경계는 `UNIFIED_ARCHITECTURE.md`를 본다.
-- `data/eval/cases_*.jsonl`을 학습에 사용하지 않는다.
-- 이 프로젝트의 `data/source`는 실습 전용으로 새로 만든 데이터다.
-- 기존 프롬프트 `intent-v20`은 보존하고, UI/API가 전달하는
-  `selected_dataset_ids`를 지원하는 `intent-v21`을 활성화했다.
-
-## 파일 흐름
-
-| 경로 | 역할 | 직접 수정 여부 |
-|---|---|---|
-| `data/source/*_cases.jsonl` | 사람이 검토할 요청과 정답 | 수정 가능 |
-| `prompts/intent-v21.txt` | 학습에 사용할 활성 시스템 프롬프트 | 실제 Agent 적용 시 별도 동기화 필요 |
-| `scripts/prepare_data.py` | 소스 검증 및 MLX 형식 생성 | 보통 수정하지 않음 |
-| `data/mlx/*.jsonl` | MLX-LM이 실제로 읽는 생성 데이터 | 직접 수정 금지 |
-| `configs/qlora.yaml` | 작은 모델 QLoRA 설정 | 실험 시 수정 가능 |
-| `adapters/` | 학습된 LoRA 보정값 | 자동 생성 |
-| `merged_model/` | 원본과 LoRA를 합친 모델 | 자동 생성 |
-| `Modelfile` | 병합 모델을 Ollama에 등록하는 설정 | 필요할 때 수정 |
-
-통합 Ollama 평가는 `scripts/evaluate_ollama.sh` 또는
-`scripts/evaluate_ollama_unified.py`를 사용한다. 결과는 `outputs/ollama/`에 저장된다.
-지금까지 저장된 MLX, HF, Ollama 결과의 비교 범위와 유형별 분석은
-`EVALUATION_RESULTS.md`에 기록한다.
-생명과학 전문가에게 전달할 실제 공개 데이터셋 기반 요청 사례는
-`DOMAIN_REVIEW_CASES.md`에 정리한다. 이 사례집은 학습·평가 데이터가 아니다.
-
-## 1. 먼저 사용자가 검토할 것
-
-다음 세 파일의 `request_text`와 `expected`가 논리적으로 맞는지 확인한다.
+## 흐름
 
 ```text
-data/source/train_cases.jsonl
-data/source/valid_cases.jsonl
-data/source/test_cases.jsonl
+학습 데이터 작성·검수 → MLX 채팅 형식 변환 → LoRA / QLoRA 학습 → 어댑터 테스트
+→ 원본과 병합(fuse) → 양자화 → Ollama 등록 → 같은 평가기로 비교
 ```
 
-특히 다음을 확인한다.
+- **데이터**: 논문과 nf-core·ENCODE 공식 문서를 바탕으로 직접 만든 실습 데이터(학습 120, 검증 32, 테스트 32)입니다. 평가셋 문장은 학습에 쓰지 않았습니다.
+- **모델**: Qwen3-0.6B, Qwen3-4B (bf16과 MLX 2·3·4bit 양자화)
+- **환경**: Apple M3 Pro 18GB, MLX(mlx-lm), Hugging Face PEFT(MPS)
+- **평가**: temperature 0, thinking off. `exact`는 6개 필드가 모두 정답과 같은 비율입니다.
 
-- 명시하지 않은 값을 정답에 넣지 않았는가
-- 선택되지 않은 대안을 임의로 선택하지 않았는가
-- 빈 `analysis_type`, `dataset_ids`, `organism`이 `unresolved`와 일치하는가
-- 모호한 design은 `design.<key>`로 표시했는가
-- 실제 평가셋의 문장이나 정답을 복사하지 않았는가
+## 결과
 
-현재 데이터는 12/4/4건뿐이다. 전체 절차를 실행하기 위한 최소 샘플이지,
-일반화 성능을 확보하기 위한 학습셋이 아니다.
+### 1. 양자화 + QLoRA: 메모리 4.5배 절약, 정확도 유지
 
-## 논문·공식 문서 기반 300건 후보 데이터
+모든 어댑터를 같은 설정(rank 8, q/v projection, 240 iters)으로 학습했습니다. 테스트 32건.
 
-기존 20건은 그대로 보존하고 `data/source_v2`에 별도 후보 데이터셋을 두었다.
-대표 논문과 nf-core/ENCODE 공식 문서에서 파이프라인별 입력·설계 축을 정한 뒤,
-이를 바탕으로 세 개 turn을 포함한 시나리오 60개와 단일 질문·정답형 120건을
-구성했다. 변환 단계에서 시나리오를 180개 상태로 펼쳐 총 300개의 학습 예시가 된다.
+| 모델 + 어댑터 | 가중치 | exact | 핵심 4필드 | 생성 속도 |
+|---|---:|---:|---:|---:|
+| Qwen3-4B bf16 + LoRA (기준) | 8.05 GB | 17/32 | 27/32 | 10.7 tok/s |
+| **Qwen3-4B 3bit + QLoRA** | **1.77 GB** | **17/32** | **27/32** | **22.2 tok/s** |
+| Qwen3-4B 4bit + QLoRA | 2.27 GB | 14/32 | 25/32 | 20.9 tok/s |
+| Qwen3-0.6B bf16 + LoRA | 1.19 GB | 16/32 | 24/32 | 57.2 tok/s |
 
-```bash
-.venv/bin/python scripts/build_sourced_dataset.py
-.venv/bin/python scripts/prepare_data.py \
-  --source-dir data/source_v2 \
-  --output-dir data/mlx_v2
-```
+### 2. bf16에서 학습한 LoRA를 양자화 모델에 옮겨 붙이면 무너짐
 
-출처와 검토 기준은 `data/source_v2/DATASET_CARD.md`, 전체 서지는
-`data/source_v2/sources.json`에서 확인한다. `scenarios.jsonl`은 한 줄에 전체
-시나리오 하나, `direct_qa.jsonl`은 한 줄에 질문·정답 하나를 저장한다.
+| 같은 4B 3bit 모델 | exact | 형식 유효 |
+|---|---:|---:|
+| LoRA 없음 | 0/32 | – |
+| bf16에서 학습한 LoRA를 그대로 붙임 | **0/32** | 3% |
+| 3bit 위에서 직접 학습 (QLoRA) | **17/32** | 100% |
 
-`configs/qlora.yaml`은 아직 기존 `data/mlx`를 가리킨다. 300건의 정답과 실제
-IntentSpec/RunSpec 필드 계약을 검수하기 전에는 새 데이터로 학습 설정을 바꾸지 않는다.
+LoRA 보정값은 bf16 가중치를 기준으로 맞춰진 아주 작은 값인데, 3bit 양자화의 반올림 오차가 그보다 커서 학습 효과가 묻혔습니다. 4bit에 옮겨 붙였을 때는 10/32였습니다.
+자세한 내용은 [양자화 비교 결과 페이지](docs/qwen3-quantization-comparison.html)에 있습니다.
 
-### 반복도를 낮춘 학습 후보
+### 3. 실패 사례만 모아 재학습하면 다른 곳이 망가짐
 
-`source_v2`의 300건은 비교 기준으로 보존한다. 표면 표현만 달라지는 단일 질문과
-역할이 겹치는 시나리오를 학습에 과도하게 반복하지 않도록
-`data/source_v3_compact` 후보를 별도로 생성한다.
+4B LoRA가 틀린 패턴 19건만으로 재학습했습니다.
 
-```bash
-.venv/bin/python scripts/build_compact_dataset.py
-.venv/bin/python scripts/prepare_data.py \
-  --source-dir data/source_v3_compact \
-  --output-dir data/mlx_v3_compact
-```
+| | 원본 LoRA | 실패 사례로 재학습 |
+|---|---:|---:|
+| exact | 17/32 | 18/32 |
+| unresolved 필드 | 21/32 | **27/32** |
+| dataset_ids 필드 | 32/32 | **24/32** |
+| 분석 유형 미정 사례 | 4/4 | **0/4** |
 
-compact 버전은 시나리오 48개를 3단계 상태 144건으로 펼치고, 파이프라인별로
-서로 다른 판단 유형의 단일 질문을 10건씩만 유지한다. 최종 구성은 184건이며
-학습 120건, 검증 32건, 테스트 32건이다. 네 파이프라인은 각각 46건으로 같다.
-수를 맞추기 위한 유사 문장보다 누락·모호성·충돌·정정·설계 필드처럼 서로 다른
-판단 유형을 우선한다. 이 버전 역시 도메인 검수 전에는 실제 학습 설정의 기본값으로
-사용하지 않는다.
+전체 점수는 1건 늘었지만, 7건이 고쳐지는 동안 6건이 새로 틀렸습니다. 틀린 8건은 재학습 데이터에 있던 `FB-*` 형식 ID를 그대로 복사했습니다. 재학습 데이터의 분포가 그대로 출력에 새어 나온 것입니다.
 
-### 시나리오 중심 일반화 후보
+### 4. 그 밖에
 
-`data/source_v4_scenarios`는 패턴과 파이프라인의 전체 조합을 생성하지 않고, 논문과
-nf-core 문서가 뒷받침하는 서로 다른 연구 목적을 먼저 작성한 데이터셋이다. 한 줄이
-하나의 완전한 요청과 IntentSpec이며, 여러 확인 단계로 확장하지 않는다.
+- **재시도는 형식만 고침**: 스키마 검증에 실패하면 최대 2번 다시 생성하게 했더니 형식 유효는 30→32건이 됐지만 exact는 17건 그대로였습니다.
+- **0.6B에서 PEFT 방식 비교** (QLoRA, RsLoRA, QDoRA, QPiSSA): 모두 exact 0~2/32로 낮았고, eval loss와 exact가 일관되게 움직이지 않았습니다.
+- **LoRA 없는 기본 모델**은 5종 모두 `unresolved` 필드를 빠뜨려 exact가 0이었습니다. 2bit 모델은 JSON을 하나도 만들지 못했습니다.
 
-```bash
-uv run python scripts/build_scenario_dataset.py
-uv run python scripts/prepare_data.py \
-  --source-dir data/source_v4_scenarios \
-  --output-dir data/mlx_v4_scenarios
-```
+## 배운 점
 
-전체 96건은 학습 72건, 검증 12건, 테스트 12건으로 나뉘며 네 분석 유형을 각각
-24건 포함한다. 모든 요청문은 고유하고, 내부 dataset ID는 사용자 문장에 나타나지
-않는다. 구성 원칙과 검토 범위는
-`data/source_v4_scenarios/DATASET_CARD.md`에서 확인한다. 기존 v3는 통제된 패턴
-기준선으로 보존하며, v4도 도메인 검토 전에는 학습 설정의 기본값으로 바꾸지 않는다.
+- **LoRA는 실제로 배포할 가중치 위에서 학습해야 합니다.** 같은 3bit 모델이 학습 방식만 바꿔 0/32에서 17/32가 됐습니다.
+- **같은 메모리 예산이면 큰 모델을 양자화해서 QLoRA로 학습하는 쪽이 작은 원본 모델과 같거나 조금 나았습니다.** 다만 속도가 중요하면 0.6B도 좋은 선택입니다. 차이는 1건이고 속도는 2.6배입니다.
+- **어려운 사례에서는 모델 크기보다 학습 데이터가 상한을 정하고 있었습니다.** 테스트 25~32번에서 4B bf16은 5/8, 3bit QLoRA는 1/8, 0.6B는 0/8이었고, 3bit QLoRA와 0.6B가 맞힌 사례도 거의 같았습니다.
+- **피드백 학습에는 정상 사례를 함께 넣어야 합니다.** 실패 사례만으로는 그 데이터의 ID 형식과 편향까지 함께 배웁니다.
+- **loss는 이 작업의 품질 지표로 쓸 수 없었습니다.** 4bit QLoRA는 val loss가 가장 낮았지만(0.011) exact는 3bit(0.020, 17/32)보다 낮은 14/32였습니다. 구조화 출력은 필드 하나만 틀려도 실패라서, 실제 평가기로 측정해야 합니다.
 
-## 2. 환경 설치
+## 한계
 
-인터넷 연결이 필요하다. 프로젝트 루트에서 실행한다.
+- 테스트가 32건이라 1~3건 차이는 통계적으로 구분되지 않습니다. 3bit가 4bit보다 높게 나온 것도 노이즈로 봅니다.
+- 단일 작업, 단일 모델 계열(Qwen3), 단일 seed입니다.
+- MLX affine 양자화만 다뤘습니다. Ollama GGUF(Q4_K_M 등)에서는 결과가 다를 수 있습니다.
+- 실습용 소규모 데이터라서, 운영 수준의 정확도 근거로 쓰지 않습니다.
+
+## 실행
 
 ```bash
-# 저장소 루트에서 실행
 uv sync --dev
+uv run python -m pytest -q                              # 120 tests
+bash scripts/run_quantization_comparison.sh             # 실험 1: 양자화 + 기본 모델
+bash scripts/run_quantization_lora_comparison.sh        # 실험 2: bf16 LoRA 이식
+bash scripts/run_quantization_qlora_comparison.sh       # 실험 3: QLoRA 학습 + 비교
 ```
 
-MLX-LM과 `Qwen3-0.6B-4bit`는 이후 명령에서 다운로드된다.
+데이터 생성부터 Ollama 등록까지 단계별 명령은 [docs/USAGE.md](docs/USAGE.md)에 있습니다.
+모델 가중치, 어댑터, 실행 결과(`artifacts/`, `adapters/`, `merged_model/`, `outputs/`)는 용량 때문에 저장소에 올리지 않았습니다.
 
-## 3. 데이터 생성과 정적 검증
-
-```bash
-uv run python scripts/prepare_data.py
-uv run pytest
-uv run ruff check .
-```
-
-성공하면 다음 파일이 생긴다.
+## 구성
 
 ```text
-data/mlx/train.jsonl
-data/mlx/valid.jsonl
-data/mlx/test.jsonl
-data/mlx/manifest.json
+data/source*/           직접 작성·검수한 학습 데이터 (버전별)
+data/mlx*/              MLX 학습 형식으로 변환한 데이터
+data/eval/              평가셋 (학습에 쓰지 않음)
+prompts/                시스템 프롬프트 버전
+configs/                MLX LoRA/QLoRA 설정, configs/hf/ 는 PEFT 방식별 설정
+scripts/                데이터 생성, 학습, 병합, 양자화, Ollama 등록, 평가
+src/intent_pipeline/    공통 평가 계약과 채점기
+experiments/sequora_s2_4b/  실제 S2 입력 형식 데이터로 LoRA vs QLoRA를 비교한 실험 설정
+docs/                   양자화 비교 결과 페이지, 단계별 실행 가이드
 ```
 
-## 4. 학습 전 기준선 기록
-
-Ollama 앱을 실행한 상태에서 다음을 실행한다.
-
-```bash
-bash scripts/evaluate_baseline.sh
-```
-
-이 기준선은 학습 효과를 대략 확인하기 위한 것이다. Ollama 기본 모델과 MLX
-체크포인트의 양자화 방식이 다를 수 있으므로 엄밀한 모델 비교로 해석하지 않는다.
-
-## 5. QLoRA 학습
-
-```bash
-bash scripts/train.sh
-```
-
-사용하는 모델이 이미 4비트이므로 MLX-LM은 작은 LoRA 가중치만 학습한다.
-완료되면 다음 파일이 생성된다.
-
-```text
-adapters/adapters.safetensors
-adapters/adapter_config.json
-```
-
-학습 로그에서는 training loss뿐 아니라 validation loss도 확인한다. training loss만
-내려가고 validation loss가 올라가면 작은 데이터셋을 암기하고 있다는 뜻이다.
-
-## 6. 어댑터 테스트
-
-```bash
-bash scripts/test_adapter.sh
-```
-
-이 단계는 MLX 환경에서 원본 모델과 어댑터 조합이 정상적으로 로드되는지 확인한다.
-
-## 7. 원본과 LoRA 병합
-
-```bash
-bash scripts/fuse.sh
-```
-
-`--dequantize`를 사용해 병합 결과를 독립적인 비양자화 모델로 저장한다. 이 파일은
-최종 모델이 아니라 Ollama용 배포 양자화를 하기 전 중간 결과다.
-
-## 8. INT4 양자화 및 Ollama 등록
-
-먼저 Ollama 앱을 실행한다. 그다음 다음 명령을 실행한다.
-
-```bash
-bash scripts/register_ollama.sh
-```
-
-정상적으로 끝나면 모델 이름은 다음과 같다.
-
-```text
-sequora-intent-practice:latest
-```
-
-현재 Ollama가 MLX Safetensors 검증 단계에서만 거부한다면 원인을 먼저 확인한다.
-`--force`는 검증이 잘못된 것이 확인된 경우에만 수동으로 사용한다.
-
-## 9. 기존 평가 하네스로 실행
-
-```bash
-bash scripts/evaluate_ollama.sh sequora-intent-practice:latest
-```
-
-결과는 기존 평가 프로젝트의 자동 파일명 규칙으로 저장된다. 작은 모델이므로 점수가
-낮거나 JSON Schema 실패가 많아도 이상하지 않다. 여기서는 다음을 확인한다.
-
-- 등록된 모델이 Ollama API에서 응답하는가
-- `intent-v21`과 JSON Schema를 받을 수 있는가
-- 학습 전보다 JSON 형식과 필드 행동이 달라졌는가
-- 전체 과정이 재현 가능한가
-
-## 나중에 Qwen3.5-9B로 옮길 때
-
-데이터와 평가 원칙은 유지하고 학습 환경만 외부 NVIDIA GPU용
-Transformers/PEFT/TRL로 교체한다. 9B에서 학습한 LoRA는 반드시 9B의 정확히 같은
-원본 revision에 병합해야 한다. 이 0.6B 어댑터를 9B 모델에 붙일 수는 없다.
-
-## Hugging Face에서 표준 LoRA와 4비트 학습 방식 비교
-
-기존 Apple Silicon용 MLX 흐름과 별도로 Hugging Face
-Transformers/PEFT/TRL 비교 코드를 추가했다. 표준 `lora`는 `Qwen/Qwen3-4B`를 양자화하지 않은 원본 정밀도
-모델에 adapter만 붙이는 기준선이고, 나머지 방식은 4비트 학습 경로를 사용한다. 실행 장치는 CUDA, Apple Silicon
-MPS, CPU 순서로 자동 선택하며, 네 설정은 모델·데이터·seed·rank·학습률·batch·
-epoch가 같다. CPU는 기능 확인용으로만 권장하며 전체 학습은 매우 느릴 수 있다.
-
-```bash
-uv sync --dev --group hf
-
-uv run python scripts/prepare_data.py \
-  --source-dir data/source_v4_scenarios \
-  --output-dir data/mlx_v4_scenarios
-
-uv run python scripts/train_hf.py --config configs/hf/lora.json
-uv run python scripts/train_hf.py --config configs/hf/qlora.json
-uv run python scripts/train_hf.py --config configs/hf/rslora.json
-uv run python scripts/train_hf.py --config configs/hf/qdora.json
-```
-
-학습된 표준 LoRA 어댑터의 test split은 다음 명령으로 생성·채점한다. 결과는
-`outputs/hf/<method>/evaluation/`에 JSONL 예측과 요약 JSON으로 저장된다.
-
-```bash
-uv run --group hf python scripts/evaluate_hf.py \
-  --config configs/hf/lora.json
-
-uv run --group hf python scripts/evaluate_hf.py \
-  --config configs/hf/qlora.json
-```
-
-Apple Silicon에서 PyTorch가 MPS를 감지하지 못하면 표준 HF LoRA는 CPU로 자동 전환하지 않고
-즉시 중단한다. 이 경우 Apple Silicon 네이티브 MLX 표준 LoRA 경로를 사용한다.
-
-```bash
-bash scripts/train_mlx_lora_4b.sh
-bash scripts/test_mlx_lora_4b.sh
-```
-
-MLX 경로는 `mlx-community/Qwen3-4B-bf16` 원본 정밀도 모델을 사용한다. `-4bit` 모델이
-아니므로 이번 표준 LoRA 실험에서는 양자화를 적용하지 않는다.
-
-MLX test 결과는 다음 위치에 저장된다.
-
-```text
-outputs/mlx/qwen3_4b_v3/test_predictions.jsonl
-outputs/mlx/qwen3_4b_v3/test_summary.json
-```
-
-QPiSSA는 양자화 전에 원본 정밀도 가중치를 분해해야 하므로 두 단계로 실행한다.
-CUDA가 있으면 CUDA를 사용하고, 없으면 호환성을 위해 CPU float32에서 SVD를
-수행한다. 이후 4비트 학습은 MPS가 있으면 MPS에서 실행된다.
-
-```bash
-uv run python scripts/prepare_qpissa.py --config configs/hf/qpissa.json
-uv run python scripts/train_hf.py --config configs/hf/qpissa.json
-```
-
-- LoRA: 양자화하지 않은 원본 정밀도 모델에 기본 LoRA adapter만 적용하는 기준선
-- QLoRA: 기본 LoRA 초기화와 NF4 4비트 기반 모델
-- rsLoRA: 같은 조건에서 `use_rslora=True`
-- QDoRA: 같은 조건에서 `use_dora=True`
-- QPiSSA: `pissa_niter_16`으로 원본 모델을 분해한 뒤 residual 모델을 NF4로 학습
-
-결과는 `outputs/hf/<method>/` 아래에 저장한다. QPiSSA는 원래 어댑터와 함께
-일반 기반 모델에 다시 적용할 수 있는 `adapter_standard_lora`도 저장한다. 현재
-설정은 과적합 위험을 낮추기 위해 rank 8, 2 epoch, learning rate 5e-5로 시작한다.
-개발셋 loss가 악화되면 epoch나 학습률을 늘리지 말고 먼저 중단한다.
-
+| 문서 | 내용 |
+|---|---|
+| [EVALUATION_RESULTS.md](EVALUATION_RESULTS.md) | 실험별 결과 표와 비교 가능 범위 |
+| [EXPERIMENT_GUIDE.md](EXPERIMENT_GUIDE.md) | 모델·데이터·학습 방식을 바꿀 때 고칠 파일과 명령 |
+| [UNIFIED_ARCHITECTURE.md](UNIFIED_ARCHITECTURE.md) | 평가기 구조 |
+| [STRUCTURED_RETRY_AND_FEEDBACK.md](STRUCTURED_RETRY_AND_FEEDBACK.md) | 재시도와 피드백 수집 설계 |
+| [PROJECT_NOTES.md](PROJECT_NOTES.md) | 진행 기록 |
