@@ -1,0 +1,35 @@
+# Small Apple-Silicon practice model. Because this checkpoint is already 4-bit,
+# MLX-LM trains LoRA adapters with the QLoRA path.
+model: "mlx-community/Qwen3-0.6B-4bit"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "data/mlx"
+seed: 42
+
+# This configuration is deliberately small and conservative. Its purpose is to
+# verify the complete workflow, not to claim production-quality accuracy.
+num_layers: 16
+batch_size: 1
+iters: 100
+val_batches: -1
+learning_rate: 5.0e-5
+steps_per_report: 5
+steps_per_eval: 20
+grad_accumulation_steps: 1
+adapter_path: "adapters"
+save_every: 20
+test: false
+test_batches: -1
+max_seq_length: 1536
+grad_checkpoint: false
+mask_prompt: true
+
+lora_parameters:
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.v_proj"
+  rank: 8
+  scale: 16.0
+  dropout: 0.05
+
