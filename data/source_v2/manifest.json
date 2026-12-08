@@ -1,0 +1,23 @@
+{
+  "dataset_version": "source-v2",
+  "source_objects": 180,
+  "training_examples_after_expansion": 300,
+  "training_splits_after_expansion": {
+    "train": 240,
+    "valid": 30,
+    "test": 30
+  },
+  "formats": {
+    "scenario_objects": 60,
+    "direct_qa_objects": 120
+  },
+  "analysis_families": {
+    "rnaseq": 75,
+    "scrnaseq": 75,
+    "atacseq": 75,
+    "sarek": 75
+  },
+  "source_count": 14,
+  "generator_sha256": "94568206bb39f17f87cc30836b77b883afcdb77637aa4ef369473be8b9e0c50c",
+  "review_status": "requires_domain_review_before_training"
+}

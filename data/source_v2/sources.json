@@ -1,0 +1,164 @@
+[
+  {
+    "source_id": "RNASEQ_NFCORE_USAGE",
+    "analysis_family": "rnaseq",
+    "kind": "official_documentation",
+    "title": "nf-core/rnaseq: Usage",
+    "url": "https://nf-co.re/rnaseq/latest/docs/usage/",
+    "supports": [
+      "samplesheet fields",
+      "single-end versus paired-end input",
+      "library strandedness",
+      "reference FASTA and annotation inputs"
+    ]
+  },
+  {
+    "source_id": "RNASEQ_CONESA_2016",
+    "analysis_family": "rnaseq",
+    "kind": "peer_reviewed_paper",
+    "title": "A survey of best practices for RNA-seq data analysis",
+    "doi": "10.1186/s13059-016-0881-8",
+    "url": "https://doi.org/10.1186/s13059-016-0881-8",
+    "supports": [
+      "experimental design and replication",
+      "read layout and stranded protocols",
+      "reference genome or transcriptome choices"
+    ]
+  },
+  {
+    "source_id": "RNASEQ_LOVE_2014",
+    "analysis_family": "rnaseq",
+    "kind": "peer_reviewed_paper",
+    "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+    "doi": "10.1186/s13059-014-0550-8",
+    "url": "https://doi.org/10.1186/s13059-014-0550-8",
+    "supports": [
+      "condition and contrast information for differential expression"
+    ]
+  },
+  {
+    "source_id": "SCRNASEQ_NFCORE_USAGE",
+    "analysis_family": "scrnaseq",
+    "kind": "official_documentation",
+    "title": "nf-core/scrnaseq: Usage",
+    "url": "https://nf-co.re/scrnaseq/latest/docs/usage/",
+    "supports": [
+      "samplesheet fields",
+      "10x, Drop-seq, and Smart-seq protocol selection",
+      "expected cell count",
+      "reference genome inputs"
+    ]
+  },
+  {
+    "source_id": "SCRNASEQ_LUECKEN_2019",
+    "analysis_family": "scrnaseq",
+    "kind": "peer_reviewed_paper",
+    "title": "Current best practices in single-cell RNA-seq analysis: a tutorial",
+    "doi": "10.15252/msb.20188746",
+    "url": "https://doi.org/10.15252/msb.20188746",
+    "supports": [
+      "quality control, normalization, batch correction, and downstream analysis"
+    ]
+  },
+  {
+    "source_id": "SCRNASEQ_TUNG_2017",
+    "analysis_family": "scrnaseq",
+    "kind": "peer_reviewed_paper",
+    "title": "Batch effects and the effective design of single-cell gene expression studies",
+    "doi": "10.1038/srep39921",
+    "url": "https://doi.org/10.1038/srep39921",
+    "supports": [
+      "batch-aware and non-confounded experimental design"
+    ]
+  },
+  {
+    "source_id": "ATACSEQ_NFCORE_USAGE",
+    "analysis_family": "atacseq",
+    "kind": "official_documentation",
+    "title": "nf-core/atacseq: Usage",
+    "url": "https://nf-co.re/atacseq/docs/usage/",
+    "supports": [
+      "samplesheet fields",
+      "replicate and control relationships",
+      "single-end versus paired-end input",
+      "reference FASTA and annotation inputs"
+    ]
+  },
+  {
+    "source_id": "ATACSEQ_ENCODE_STANDARDS",
+    "analysis_family": "atacseq",
+    "kind": "consortium_standard",
+    "title": "ENCODE ATAC-seq Data Standards and Processing Pipeline",
+    "url": "https://www.encodeproject.org/atac-seq/",
+    "supports": [
+      "biological replicates, library metadata, and reference alignment"
+    ]
+  },
+  {
+    "source_id": "ATACSEQ_BUENROSTRO_2013",
+    "analysis_family": "atacseq",
+    "kind": "peer_reviewed_paper",
+    "title": "Transposition of native chromatin for fast and sensitive epigenomic profiling",
+    "doi": "10.1038/nmeth.2688",
+    "url": "https://doi.org/10.1038/nmeth.2688",
+    "supports": [
+      "ATAC-seq as an assay of accessible chromatin"
+    ]
+  },
+  {
+    "source_id": "ATACSEQ_YAN_2020",
+    "analysis_family": "atacseq",
+    "kind": "peer_reviewed_paper",
+    "title": "From reads to insight: a hitchhiker's guide to ATAC-seq data analysis",
+    "doi": "10.1186/s13059-020-1929-3",
+    "url": "https://doi.org/10.1186/s13059-020-1929-3",
+    "supports": [
+      "ATAC-seq quality control, alignment, and peak calling"
+    ]
+  },
+  {
+    "source_id": "SAREK_NFCORE_USAGE",
+    "analysis_family": "sarek",
+    "kind": "official_documentation",
+    "title": "nf-core/sarek: Usage",
+    "url": "https://nf-co.re/sarek/latest/docs/usage/",
+    "supports": [
+      "WGS, WES, and targeted sequencing inputs",
+      "patient, sample, lane, and tumor-normal status",
+      "reference genome and samplesheet inputs"
+    ]
+  },
+  {
+    "source_id": "SAREK_NYSTEDT_2020",
+    "analysis_family": "sarek",
+    "kind": "peer_reviewed_paper",
+    "title": "Sarek: A portable workflow for whole-genome sequencing analysis of germline and somatic variants",
+    "doi": "10.12688/f1000research.16665.2",
+    "url": "https://doi.org/10.12688/f1000research.16665.2",
+    "supports": [
+      "germline and somatic variant workflow scenarios"
+    ]
+  },
+  {
+    "source_id": "SAREK_GATK_2013",
+    "analysis_family": "sarek",
+    "kind": "peer_reviewed_protocol",
+    "title": "From FastQ data to high confidence variant calls: the GATK best practices pipeline",
+    "doi": "10.1002/0471250953.bi1110s43",
+    "url": "https://doi.org/10.1002/0471250953.bi1110s43",
+    "supports": [
+      "reference-based preprocessing and germline variant discovery"
+    ]
+  },
+  {
+    "source_id": "SAREK_MUTECT2_2019",
+    "analysis_family": "sarek",
+    "kind": "primary_preprint",
+    "title": "Calling Somatic SNVs and Indels with Mutect2",
+    "doi": "10.1101/861054",
+    "url": "https://doi.org/10.1101/861054",
+    "supports": [
+      "somatic SNV and indel calling, including tumor-normal contexts"
+    ]
+  }
+]
