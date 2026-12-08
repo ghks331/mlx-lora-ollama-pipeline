@@ -1,0 +1,86 @@
+{
+ "seed": 4242,
+ "prompt_version": "intent-v4",
+ "plan": {
+  "core": [
+   25,
+   4
+  ],
+  "no_param": [
+   20,
+   3
+  ],
+  "missing_organism": [
+   15,
+   3
+  ],
+  "param_exact": [
+   45,
+   7
+  ],
+  "param_natural": [
+   50,
+   8
+  ],
+  "param_tool": [
+   35,
+   6
+  ],
+  "param_invalid": [
+   25,
+   4
+  ],
+  "multi": [
+   35,
+   5
+  ]
+ },
+ "counts": {
+  "train": 250,
+  "valid": 40
+ },
+ "dropped": [],
+ "held_out_parameter_names": [
+  "atacseq:aligner",
+  "atacseq:keep_dups",
+  "atacseq:read_length",
+  "atacseq:skip_deseq2_qc",
+  "atacseq:skip_merge_replicates",
+  "atacseq:skip_peak_annotation",
+  "atacseq:skip_plot_profile",
+  "atacseq:skip_qc",
+  "atacseq:skip_trimming",
+  "atacseq:with_control",
+  "rnaseq:aligner",
+  "rnaseq:bracken_precision",
+  "rnaseq:contaminant_screening_input",
+  "rnaseq:gffread_transcript_fasta",
+  "rnaseq:save_bbsplit_reads",
+  "rnaseq:save_unaligned",
+  "rnaseq:skip_gtf_filter",
+  "rnaseq:skip_markduplicates",
+  "rnaseq:skip_qualimap",
+  "rnaseq:skip_stringtie",
+  "rnaseq:skip_trimming",
+  "rnaseq:skip_umi_extract",
+  "rnaseq:trimmer",
+  "rnaseq:umi_dedup_tool",
+  "rnaseq:umitools_dedup_stats",
+  "rnaseq:use_rustqc",
+  "rnaseq:use_sentieon_star",
+  "sarek:aligner",
+  "sarek:ascat_min_map_qual",
+  "sarek:save_reference",
+  "sarek:step",
+  "sarek:vep_loftee",
+  "sarek:vep_phenotypes",
+  "sarek:vep_spliceregion",
+  "scrnaseq:aligner",
+  "scrnaseq:save_reference",
+  "scrnaseq:simpleaf_umi_resolution",
+  "scrnaseq:skip_cellranger_renaming",
+  "scrnaseq:skip_qcatch"
+ ],
+ "excluded_eval_combos": 80,
+ "excluded_eval_ids": 37
+}

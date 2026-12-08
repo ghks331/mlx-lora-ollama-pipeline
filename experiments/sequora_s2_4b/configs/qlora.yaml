@@ -1,0 +1,31 @@
+# QLoRA: same data and hyperparameters as configs/mlx_lora_4b.yaml, but trained
+# directly on the locally quantized 4bit base (scripts/quantize_mlx.sh).
+model: "artifacts/mlx_quant/qwen3_4b_4bit"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "experiments/sequora_s2_4b/data"
+seed: 42
+num_layers: 16
+batch_size: 1
+iters: 500
+val_batches: -1
+learning_rate: 5.0e-5
+steps_per_report: 5
+steps_per_eval: 50
+grad_accumulation_steps: 1
+adapter_path: "experiments/sequora_s2_4b/adapters/qlora"
+save_every: 100
+test: false
+test_batches: -1
+max_seq_length: 1024
+grad_checkpoint: true
+mask_prompt: true
+
+lora_parameters:
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.v_proj"
+  rank: 8
+  scale: 8.0
+  dropout: 0.05

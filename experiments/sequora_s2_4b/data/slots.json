@@ -1,0 +1,5772 @@
+[
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-k88",
+  "language": "ko",
+  "params": [],
+  "request": "사람 single-cell RNA-seq 데이터 sc-k88 분석 좀 돌려줄 수 있어? 클러스터링하고 세포 타입 어노테이션까지 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-v73",
+  "language": "ko",
+  "params": [],
+  "request": "rna-v73 데이터셋으로 사람 샘플 bulk RNA-seq 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-v96",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a single-cell RNA-seq analysis on our human PBMC samples, dataset sc-v96, and show me the cell clusters and their marker genes?"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-p33",
+  "language": "ko",
+  "params": [],
+  "request": "안녕하세요, 사람 샘플로 만든 bulk RNA-seq 데이터 bulk-p33 분석 좀 돌려주실 수 있나요? 결과 나오면 알려주세요!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-v95",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 bulk RNA-seq 데이터 rna-v95 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-q10",
+  "language": "ko",
+  "params": [],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-q10 분석 좀 돌려줄 수 있어? 클러스터링이랑 세포 타입 확인까지 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-q87",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 single-cell RNA-seq 데이터 cell-q87 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "chrom-p54",
+  "language": "en",
+  "params": [],
+  "request": "Could you run ATAC-seq analysis on my mouse samples? The dataset ID is chrom-p54, and I'd like to see the accessible chromatin regions."
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k71",
+  "language": "ko",
+  "params": [],
+  "request": "chrom-k71 데이터셋으로 사람 ATAC-seq 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-q71",
+  "language": "ko",
+  "params": [],
+  "request": "mouse bulk RNA-seq 데이터 rna-q71 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-z65",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a single-cell RNA-seq analysis on dataset drop-z65? It's from human peripheral blood samples, and I'd like to see the cell clusters and which cell types are present."
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-k89",
+  "language": "en",
+  "params": [],
+  "request": "Can you run the ATAC-seq analysis on our human samples, dataset atac-k89? I'd like to see the accessible chromatin peaks and which regions differ between conditions."
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-p56",
+  "language": "ko",
+  "params": [],
+  "request": "atac-p56 데이터셋으로 사람 ATAC-seq 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k78",
+  "language": "ko",
+  "params": [],
+  "request": "사람 샘플 ATAC-seq 데이터 chrom-k78 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-k81",
+  "language": "ko",
+  "params": [],
+  "request": "사람 샘플로 만든 bulk RNA-seq 데이터 bulk-k81 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "atac-q99",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 ATAC-seq 데이터 atac-q99 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-q41",
+  "language": "ko",
+  "params": [],
+  "request": "사람 ATAC-seq 데이터 chrom-q41 분석 좀 돌려줄 수 있어? 열린 염색질 영역 뽑아서 결과 정리해주면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-k74",
+  "language": "ko",
+  "params": [],
+  "request": "사람 single-cell RNA-seq 데이터 drop-k74 분석 좀 돌려줄래? 결과 나오면 간단하게 정리해서 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-p69",
+  "language": "ko",
+  "params": [],
+  "request": "germ-p69 데이터로 사람 whole-genome germline variant calling 좀 돌려줄 수 있어? 끝나면 결과 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-v98",
+  "language": "ko",
+  "params": [],
+  "request": "germ-v98 데이터셋으로 사람 WGS germline variant calling 좀 돌려줄 수 있어? 끝나면 결과 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-k75",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a single-cell RNA-seq analysis on our human PBMC data, dataset sc-k75? I'd like to see the cell clusters and which cell types they correspond to."
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-q28",
+  "language": "ko",
+  "params": [],
+  "request": "tx-q28 데이터셋으로 사람 bulk RNA-seq 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v12",
+  "language": "ko",
+  "params": [],
+  "request": "tx-v12 데이터셋으로 사람 샘플 bulk RNA-seq 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-q22",
+  "language": "ko",
+  "params": [],
+  "request": "사람 샘플로 만든 single-cell RNA-seq 데이터 drop-q22 분석 좀 돌려줄 수 있어? 결과 나오면 간단히 정리해서 알려줘!"
+ },
+ {
+  "split": "train",
+  "category": "core",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-p97",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 전장 유전체(WGS) 데이터 wgs-p97로 germline variant calling 좀 돌려줄 수 있어?"
+ },
+ {
+  "split": "valid",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-k13",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a bulk RNA-seq differential expression analysis on dataset tx-k13? It's from mouse liver tissue, and I'd like to see which genes differ between the treated and control groups."
+ },
+ {
+  "split": "valid",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-p98",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a single-cell RNA-seq analysis on dataset cell-p98? It's from human PBMC samples, and I'd like to see the cell clusters and the marker genes for each one."
+ },
+ {
+  "split": "valid",
+  "category": "core",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-v66",
+  "language": "ko",
+  "params": [],
+  "request": "사람 single-cell RNA-seq 데이터 drop-v66 분석 좀 돌려줄 수 있어? 결과 나오면 알려줘!"
+ },
+ {
+  "split": "valid",
+  "category": "core",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-k40",
+  "language": "ko",
+  "params": [],
+  "request": "rna-k40 데이터셋으로 사람 bulk RNA-seq 분석 좀 돌려줄래? 결과 나오면 간단하게 정리도 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "atac-q59",
+  "language": "en",
+  "params": [],
+  "request": "Can you run the ATAC-seq analysis on dataset atac-q59? It's from Mus musculus, and the default settings are fine."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-q26",
+  "language": "ko",
+  "params": [],
+  "request": "안녕하세요, 사람 PBMC single-cell RNA-seq 데이터(sc-q26) 분석 좀 돌려주실 수 있나요? QC부터 클러스터링, 마커 유전자 찾기까지 Seurat 기본 설정으로 해주시면 됩니다. 파라미터는 default 그대로 괜찮아요!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "dna-k52",
+  "language": "en",
+  "params": [],
+  "request": "Please run germline variant calling on my mouse whole-genome sequencing data, dataset dna-k52. The default settings are fine."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-p51",
+  "language": "ko",
+  "params": [],
+  "request": "사람 ATAC-seq 데이터 atac-p51 분석 좀 돌려줄 수 있을까요? 인간(human, hg38) 샘플이고, 옵션은 그냥 기본 설정으로 해도 괜찮아요."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-p55",
+  "language": "en",
+  "params": [],
+  "request": "Please run a single-cell RNA-seq analysis on our human PBMC dataset, ID drop-p55. Default settings are fine for QC, normalization, clustering, and marker gene identification."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-p37",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 bulk RNA-seq 데이터 bulk-p37 분석 좀 돌려줄래? 옵션은 기본 설정으로 해도 괜찮아요."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-p67",
+  "language": "ko",
+  "params": [],
+  "request": "germ-p67 데이터로 사람 전장유전체(WGS) germline variant calling 돌려줄 수 있어? 파라미터는 기본 설정이면 충분해, 그냥 돌려줘!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "atac-q19",
+  "language": "ko",
+  "params": [],
+  "request": "마우스 ATAC-seq 데이터 atac-q19 분석 좀 돌려줄래? 기본 설정으로 해도 괜찮아. 피크 콜링이랑 QC까지 한번에 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-p38",
+  "language": "ko",
+  "params": [],
+  "request": "sc-p38 데이터셋으로 마우스 single-cell RNA-seq 분석 좀 돌려줄래? QC부터 클러스터링, 마커 유전자까지 기본 설정으로 해도 괜찮아."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-v84",
+  "language": "en",
+  "params": [],
+  "request": "Hi, could you run germline variant calling on my human whole-genome sequencing data, dataset dna-v84? The default settings are fine, so no need to customize anything."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-v43",
+  "language": "en",
+  "params": [],
+  "request": "Can you run differential expression on my human bulk RNA-seq dataset rna-v43? Default settings are fine, just send me the results table and a quick summary of the top genes."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-v69",
+  "language": "ko",
+  "params": [],
+  "request": "안녕하세요, 사람 샘플로 만든 bulk RNA-seq 데이터(bulk-v69) 분석 좀 돌려주실 수 있을까요? 설정은 기본값으로 해도 괜찮아요. 정규화랑 DE 분석까지만 해주시면 됩니다!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-p49",
+  "language": "ko",
+  "params": [],
+  "request": "tx-p49 데이터셋으로 사람 샘플 bulk RNA-seq 분석 좀 돌려줄래? 옵션은 그냥 기본 설정으로 해도 괜찮아!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-z49",
+  "language": "en",
+  "params": [],
+  "request": "Hi, could you run a bulk RNA-seq differential expression analysis on our mouse liver samples, dataset tx-z49? The default settings are fine, so no need to tweak anything. Just send me the DE gene table and a summary when it's done."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k84",
+  "language": "en",
+  "params": [],
+  "request": "Can you run a differential expression analysis on the human bulk RNA-seq data in dataset tx-k84? Default settings are fine, just send me the top DE genes and the QC summary when it's done."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-q11",
+  "language": "ko",
+  "params": [],
+  "request": "사람 WGS 데이터(wgs-q11) germline variant calling 좀 돌려줄래? 설정은 그냥 기본값으로 해도 괜찮아."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z16",
+  "language": "ko",
+  "params": [],
+  "request": "안녕하세요, 사람 샘플로 만든 bulk RNA-seq 데이터(tx-z16) 분석 좀 돌려주실 수 있을까요? 설정은 그냥 기본값으로 해도 괜찮아요!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-p32",
+  "language": "ko",
+  "params": [],
+  "request": "chrom-p32 데이터셋으로 사람(human) ATAC-seq 분석 좀 돌려줄래? 옵션은 그냥 기본 설정으로 해도 괜찮아!"
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-v48",
+  "language": "en",
+  "params": [],
+  "request": "Please run a single-cell RNA-seq analysis on my mouse dataset cell-v48, including QC, clustering, and marker gene identification. The default settings are fine."
+ },
+ {
+  "split": "train",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v19",
+  "language": "ko",
+  "params": [],
+  "request": "tx-v19 데이터셋으로 사람 샘플 bulk RNA-seq 분석 좀 돌려줄래? 옵션은 그냥 기본 설정으로 해도 괜찮아!"
+ },
+ {
+  "split": "valid",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-p82",
+  "language": "ko",
+  "params": [],
+  "request": "사람 bulk RNA-seq 데이터 bulk-p82 분석 좀 돌려줄래? 기본 설정으로 해도 괜찮아. 차등발현 결과만 정리해서 알려줘!"
+ },
+ {
+  "split": "valid",
+  "category": "no_param",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-q77",
+  "language": "ko",
+  "params": [],
+  "request": "rna-q77 데이터셋으로 사람 bulk RNA-seq 분석 좀 돌려줄 수 있어? 옵션은 그냥 기본 설정으로 해도 괜찮아!"
+ },
+ {
+  "split": "valid",
+  "category": "no_param",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-v71",
+  "language": "en",
+  "params": [],
+  "request": "Hi, could you run germline variant calling on my mouse whole-genome sequencing data, dataset wgs-v71? The default settings are fine, so no need to tweak anything. Thanks!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "bulk-v14",
+  "language": "ko",
+  "params": [],
+  "request": "bulk-v14 데이터셋으로 bulk RNA-seq 분석 좀 돌려줄 수 있어? 품질 체크하고 DESeq2로 처리군 vs 대조군 DEG 뽑아서 volcano plot이랑 상위 유전자 리스트까지 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "rna-v68",
+  "language": "ko",
+  "params": [],
+  "request": "rna-v68 벌크 RNA-seq 데이터 분석 좀 돌려줄 수 있어? 품질 체크하고 정량한 다음에 DESeq2로 처리군이랑 대조군 차등발현 유전자 뽑아주면 좋겠어. 결과는 volcano plot이랑 상위 DEG 표로 정리해줘!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "bulk-k77",
+  "language": "ko",
+  "params": [],
+  "request": "bulk-k77 데이터셋으로 bulk RNA-seq 분석 좀 돌려줄래? 샘플 QC부터 DESeq2로 차등발현 분석까지 해주고, 결과는 volcano plot이랑 상위 DEG 표로 정리해줘."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "atacseq",
+  "organism": "",
+  "dataset_id": "atac-p68",
+  "language": "ko",
+  "params": [],
+  "request": "atac-p68 데이터셋으로 ATAC-seq 분석 좀 돌려줄래? 어댑터 트리밍하고 정렬한 다음에 중복 제거하고 MACS2로 피크 콜링까지 부탁해. 마지막에 FRiP 점수랑 TSS enrichment도 같이 뽑아주면 좋겠어!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "tx-p56",
+  "language": "ko",
+  "params": [],
+  "request": "tx-p56 데이터셋으로 bulk RNA-seq 분석 좀 돌려줄 수 있어? 품질 체크(FastQC)부터 정렬, 발현량 계산, 그리고 DESeq2로 조건 간 차등발현 유전자까지 뽑아줘. 결과는 volcano plot이랑 PCA도 같이 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "scrnaseq",
+  "organism": "",
+  "dataset_id": "drop-q34",
+  "language": "ko",
+  "params": [],
+  "request": "drop-q34 데이터셋으로 single-cell RNA-seq 분석 좀 돌려줄래? QC 하고 정규화한 다음에 클러스터링이랑 UMAP까지 해주고, 클러스터별 마커 유전자도 뽑아줘. Seurat이든 Scanpy든 편한 걸로 해도 돼!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "atacseq",
+  "organism": "",
+  "dataset_id": "acc-p52",
+  "language": "en",
+  "params": [],
+  "request": "Please run a standard ATAC-seq analysis on dataset acc-p52, including adapter trimming, alignment, peak calling, and a QC report with TSS enrichment and fragment size distribution."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "scrnaseq",
+  "organism": "",
+  "dataset_id": "sc-p79",
+  "language": "ko",
+  "params": [],
+  "request": "sc-p79 데이터셋으로 single-cell RNA-seq 분석 좀 돌려줄래? QC 필터링하고 정규화한 다음에 Seurat으로 클러스터링이랑 UMAP까지 해주면 좋겠어. 클러스터별 마커 유전자도 뽑아줘!"
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "atacseq",
+  "organism": "",
+  "dataset_id": "chrom-k11",
+  "language": "en",
+  "params": [],
+  "request": "Please run the ATAC-seq analysis on dataset chrom-k11: align the reads, filter out low-quality and duplicate reads, call peaks, and send me a summary of the QC metrics, including the TSS enrichment score and the fragment size distribution."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "tx-v13",
+  "language": "en",
+  "params": [],
+  "request": "Please run a differential expression analysis on the bulk RNA-seq data in dataset tx-v13, comparing treated vs. control samples, and send me the top DE genes with log2 fold changes and adjusted p-values."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "tx-q90",
+  "language": "ko",
+  "params": [],
+  "request": "tx-q90 데이터셋으로 bulk RNA-seq 분석 좀 돌려줄 수 있어? 품질 체크하고 정규화한 다음에 DESeq2로 조건 간 DEG 뽑아서 volcano plot이랑 상위 유전자 리스트까지 정리해줘."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "sarek",
+  "organism": "",
+  "dataset_id": "dna-k88",
+  "language": "ko",
+  "params": [],
+  "request": "dna-k88 데이터로 WGS germline variant calling 좀 돌려줄래? BWA-MEM으로 정렬하고 GATK HaplotypeCaller로 SNP랑 indel 뽑아서 VCF로 줘."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "rnaseq",
+  "organism": "",
+  "dataset_id": "tx-z50",
+  "language": "ko",
+  "params": [],
+  "request": "tx-z50 데이터셋으로 bulk RNA-seq 분석 좀 돌려줄 수 있어? 품질 체크하고 정규화한 다음에 DESeq2로 처리군이랑 대조군 DEG 뽑아주고, 마지막에 volcano plot이랑 상위 유전자 리스트도 같이 정리해줘."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "atacseq",
+  "organism": "",
+  "dataset_id": "acc-q98",
+  "language": "ko",
+  "params": [],
+  "request": "acc-q98 데이터셋으로 ATAC-seq 분석 좀 돌려줄래? 어댑터 트리밍하고 정렬한 다음에 중복 제거해서 MACS2로 피크 콜링까지 해줘. 마지막에 FRiP이랑 TSS enrichment 같은 QC 지표도 같이 보고 싶어."
+ },
+ {
+  "split": "train",
+  "category": "missing_organism",
+  "pipeline": "scrnaseq",
+  "organism": "",
+  "dataset_id": "sc-z62",
+  "language": "en",
+  "params": [],
+  "request": "Please run a standard single-cell RNA-seq analysis on dataset sc-z62: QC filtering, normalization, clustering, and UMAP visualization, then list the top marker genes for each cluster."
+ },
+ {
+  "split": "valid",
+  "category": "missing_organism",
+  "pipeline": "sarek",
+  "organism": "",
+  "dataset_id": "dna-v17",
+  "language": "ko",
+  "params": [],
+  "request": "dna-v17 데이터로 WGS germline variant calling 좀 돌려줄래? BWA-MEM이랑 GATK HaplotypeCaller 쓰고, 마지막에 필터링된 VCF 파일로 뽑아주면 좋겠어."
+ },
+ {
+  "split": "valid",
+  "category": "missing_organism",
+  "pipeline": "atacseq",
+  "organism": "",
+  "dataset_id": "atac-q73",
+  "language": "ko",
+  "params": [],
+  "request": "atac-q73 데이터셋으로 ATAC-seq 분석 좀 돌려줄 수 있어? 어댑터 제거하고 정렬한 다음에 MACS2로 피크 콜링이랑 차등 접근성 분석까지 부탁해!"
+ },
+ {
+  "split": "valid",
+  "category": "missing_organism",
+  "pipeline": "sarek",
+  "organism": "",
+  "dataset_id": "dna-q63",
+  "language": "en",
+  "params": [],
+  "request": "Please run germline variant calling on the whole-genome sequencing data in dataset dna-q63 and give me a filtered VCF with SNPs and indels, plus a summary of the variant counts."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k20",
+  "language": "en",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq differential expression on human samples, dataset tx-k20. Before I start, set help_full=true so I can see the full detailed help message for the pipeline options."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-k45",
+  "language": "en",
+  "params": [
+   {
+    "name": "stranded_threshold",
+    "type": "number",
+    "enum": null,
+    "default": 0.8,
+    "desc": "The fraction of stranded reads that must be assigned to a strandedness for confident assignment. Must be at least 0.5.",
+    "value": 1.2
+   }
+  ],
+  "request": "Please run strandedness detection on my mouse bulk RNA-seq dataset bulk-k45 before quantification. Set stranded_threshold to 1.2 and tell me whether the library is forward, reverse, or unstranded."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k22",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "tx-k22 데이터셋 사람(human) bulk RNA-seq 분석 돌려줘. 설정은 skip_fastqc=true 로 해서 FastQC는 건너뛰어줘!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "drop-k29",
+  "language": "en",
+  "params": [
+   {
+    "name": "qcatch_n_partitions",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Number of partitions (max barcodes) for QCatch's empty_drops step.",
+    "value": 30
+   }
+  ],
+  "request": "Please run QCatch on my mouse single-cell RNA-seq dataset drop-k29 and set qcatch_n_partitions to 30 for the empty_drops step, then give me a summary of the barcodes it keeps."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-v61",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   }
+  ],
+  "request": "drop-v61 데이터셋으로 사람 single-cell RNA-seq 분석 파이프라인 돌리려고 하는데, 우리는 VDJ 데이터 안 써서 skip_cellrangermulti_vdjref=true 로 설정해줘. cellranger multi 쓸 때 mkvdjref 단계는 건너뛰고 나머지만 진행해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v30",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 분석 돌려줘. 데이터셋 ID는 cell-v30이고, 파라미터는 skip_cellbender=true로 설정해서 cellbender empty drops 필터 서브워크플로우는 건너뛰어줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-z32",
+  "language": "ko",
+  "params": [
+   {
+    "name": "macs_pvalue",
+    "type": "number",
+    "enum": null,
+    "default": null,
+    "desc": "p-value cutoff for peak detection, --macs_fdr and --macs_pvalue are mutually exclusive. If --macs_pvalue cutoff is set, q-value will not be calculated and reported as -1 in the final .xls file.",
+    "value": 10.0
+   }
+  ],
+  "request": "사람(human) ATAC-seq 데이터 chrom-z32 분석 좀 해줘. peak calling은 MACS로 할 건데 macs_pvalue=10.0 으로 설정해줘. macs_fdr는 같이 쓰면 안 되니까 빼고, 최종 .xls에 q-value가 -1로 나오는 건 알고 있어."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-v99",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   }
+  ],
+  "request": "sc-v99 데이터셋 사람(human) 단일세포 RNA-seq 분석 돌리려고 하는데, 우리는 VDJ 데이터 안 쓰거든. 그래서 cellranger/multi 쓸 때 mkvdjref 단계는 건너뛰고 싶어. skip_cellrangermulti_vdjref=true 로 설정해서 파이프라인 세팅 좀 잡아줄래?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-z66",
+  "language": "ko",
+  "params": [
+   {
+    "name": "min_mapped_reads",
+    "type": "number",
+    "enum": null,
+    "default": 5,
+    "desc": "Minimum percentage of uniquely mapped reads below which samples are removed from further processing.",
+    "value": 7.5
+   }
+  ],
+  "request": "rna-z66 데이터셋 사람 bulk RNA-seq 분석 좀 도와줘. QC 단계에서 min_mapped_reads=7.5 로 설정해서 uniquely mapped reads 비율이 7.5% 미만인 샘플은 이후 분석에서 빼줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-k12",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_length",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Length of the UMI(s) in the read.",
+    "value": 30
+   }
+  ],
+  "request": "마우스 WGS germline variant calling 돌리려는데, 데이터셋 wgs-k12 분석 좀 도와줘. UMI 쓴 라이브러리라서 umi_length=30 으로 설정해줘. 리드에 들어있는 UMI 길이가 30이야."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-p18",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "sc-p18 데이터셋으로 사람 단일세포 RNA-seq 분석 돌려보려는데, 어떤 옵션들이 있는지 먼저 보고 싶어요. help_full=true 로 설정해서 전체 도움말 자세하게 보여주실 수 있나요?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "acc-v99",
+  "language": "ko",
+  "params": [
+   {
+    "name": "min_reps_consensus",
+    "type": "integer",
+    "enum": null,
+    "default": 1,
+    "desc": "Number of biological replicates required from a given condition for a peak to contribute to a consensus peak.",
+    "value": 2
+   }
+  ],
+  "request": "마우스 ATAC-seq 데이터(acc-v99) 분석 중인데요, consensus peak 만들 때 min_reps_consensus=2 로 설정해 주세요. 같은 조건에서 biological replicate가 최소 2개 이상 있는 peak만 consensus에 들어가게 하고 싶어요. 이 설정으로 진행해 줄 수 있어요?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-z60",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_preseq",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip Preseq.",
+    "value": false
+   }
+  ],
+  "request": "bulk-z60 데이터셋으로 사람(Homo sapiens) bulk RNA-seq 분석 돌리려고 하는데, 파이프라인 설정에서 skip_preseq=false 로 해줘. Preseq 스킵하지 않고 library complexity도 같이 보고 싶어."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-z42",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_out_format",
+    "type": "string",
+    "enum": [
+     "json",
+     "tab",
+     "vcf"
+    ],
+    "default": "vcf",
+    "desc": "VEP output-file format.",
+    "value": "tab"
+   }
+  ],
+  "request": "germ-z42 데이터셋으로 사람 WGS germline variant calling 돌리려고 하는데, 콜링 끝나면 VEP로 annotation도 같이 해줄래? 설정은 vep_out_format=tab 으로 해서 결과 파일이 탭 구분 형식으로 나오게 해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-q15",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 drop-q15 분석하려는데, 파이프라인 옵션이 너무 많아서 헷갈려요. help_full=true로 설정해서 전체 상세 도움말 좀 보여주실 수 있나요?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-v41",
+  "language": "ko",
+  "params": [
+   {
+    "name": "min_trimmed_reads",
+    "type": "integer",
+    "enum": null,
+    "default": 10000,
+    "desc": "Minimum number of trimmed reads below which samples are removed from further processing. Some downstream steps in the pipeline will fail if this threshold is too low.",
+    "value": 30000
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 분석 좀 도와줘! 데이터셋 ID는 acc-v41이고, 파이프라인 돌릴 때 min_trimmed_reads=30000으로 설정해줘. trimming 후 리드가 30000개 미만인 샘플은 제외되게 하려고. 너무 낮으면 뒤쪽 단계에서 에러 난다던데, 이 값으로 진행해도 괜찮을까?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-k88",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_alignment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip all of the alignment-based processes within the pipeline.",
+    "value": true
+   }
+  ],
+  "request": "Please run bulk RNA-seq differential expression on human samples from dataset rna-k88 with skip_alignment=true so the pipeline skips all alignment-based processes."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-q46",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_reference",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If generated by the pipeline save the STAR index in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "tx-q46 데이터셋으로 사람(human) bulk RNA-seq 분석 돌리려고 하는데요, save_reference=true 로 설정해 주세요. 파이프라인에서 STAR index를 새로 만들면 results 디렉토리에 저장되게요."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-p98",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_ataqv",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip Ataqv.",
+    "value": true
+   }
+  ],
+  "request": "안녕하세요, 사람(human, hg38) ATAC-seq 데이터 acc-p98 분석 파이프라인 돌리려고 하는데요, skip_ataqv=true 로 설정해서 Ataqv는 건너뛰어 주세요. 나머지는 기본값으로 진행해 주시면 됩니다!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-q30",
+  "language": "ko",
+  "params": [
+   {
+    "name": "cf_contamination_adjustment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Overwrite Control-FREEC contaminationAdjustement",
+    "value": true
+   }
+  ],
+  "request": "germ-q30 데이터셋으로 사람 WGS germline variant calling 돌리려는데, 파이프라인 설정 좀 바꿔줘. cf_contamination_adjustment=true 로 설정해서 Control-FREEC의 contaminationAdjustement 값을 덮어쓰게 해줘. 나머지는 기본값 그대로 두고!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-q93",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "마우스 single-cell RNA-seq 데이터 sc-q93 분석하려고 하는데, 파이프라인 옵션이 너무 많아서 헷갈려. help_full=true로 설정해서 전체 도움말 자세하게 보여줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-q45",
+  "language": "en",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "I'm running single-cell RNA-seq analysis on human PBMC data, dataset ID cell-q45. Before I start, set help_full to true (help_full=true) so I can see the full detailed help message for the pipeline options."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-k23",
+  "language": "en",
+  "params": [
+   {
+    "name": "unstranded_threshold",
+    "type": "number",
+    "enum": null,
+    "default": 0.1,
+    "desc": "The difference in fraction of stranded reads assigned to 'forward' and 'reverse' below which a sample is classified as 'unstranded'. By default the forward and reverse fractions must differ by less than 0.1 for the sample to be called as unstranded.",
+    "value": 0.1
+   }
+  ],
+  "request": "Please run strandedness inference on my human bulk RNA-seq dataset bulk-k23 and set unstranded_threshold=0.1, so any sample where the forward and reverse stranded read fractions differ by less than 0.1 is classified as 'unstranded'. Then list each sample's call."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-k78",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "cell-k78 마우스 single-cell RNA-seq 데이터 분석 좀 돌려줘. 이번엔 MultiQC 리포트는 필요 없으니까 skip_multiqc=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-v21",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on mouse liver samples (dataset tx-v21) with the nf-core pipeline. Please show me the full help message with --help and set show_hidden=true so the hidden parameters are displayed too."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-z34",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_linting",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip linting checks during FASTQ preprocessing and filtering.",
+    "value": true
+   }
+  ],
+  "request": "bulk-z34 인간 bulk RNA-seq 데이터 분석 좀 도와줘. FASTQ 전처리랑 필터링 단계에서 린팅 검사는 건너뛰고 싶어서 skip_linting=true 로 설정해줘. 나머지는 기본값으로 돌리고 사람 레퍼런스 기준으로 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-z57",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-z57 분석 파이프라인 돌려줘. 정렬 중간 파일(STAR, CellRanger)도 결과에 같이 저장하고 싶어서 save_align_intermeds=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-v61",
+  "language": "en",
+  "params": [
+   {
+    "name": "macs_gsize",
+    "type": "number",
+    "enum": null,
+    "default": null,
+    "desc": "Effective genome size parameter required by MACS2.",
+    "value": 10.0
+   }
+  ],
+  "request": "Please run ATAC-seq peak calling on our human (Homo sapiens) samples from dataset chrom-v61. Set macs_gsize=10.0 for the MACS2 effective genome size, and give me the peak summary when it finishes."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-v17",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_trimmed",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save trimmed FastQ file intermediates.",
+    "value": true
+   }
+  ],
+  "request": "Please run whole-genome germline variant calling on my mouse samples, dataset ID germ-v17, and set save_trimmed=true so the trimmed FastQ intermediates are kept."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-k68",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_trimmed",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save trimmed FastQ file intermediates.",
+    "value": true
+   }
+  ],
+  "request": "germ-k68 데이터셋으로 사람 WGS germline variant calling 돌리려고 하는데, 설정은 save_trimmed=true 로 해줘. trimming 끝난 FastQ 중간 파일도 저장되게 하고 싶어. 파이프라인 세팅 좀 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-p72",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   }
+  ],
+  "request": "마우스 단일세포 RNA-seq 데이터 cell-p72 분석 돌리려고 하는데, VDJ 데이터는 안 쓸 거라서 skip_cellrangermulti_vdjref=true 로 설정해줘. 그러면 cellranger multi 쓸 때 mkvdjref 단계는 건너뛰는 거 맞지? 그 설정으로 파이프라인 세팅 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-k85",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "sc-k85 마우스 single-cell RNA-seq 데이터 분석 파이프라인 돌려줘. 설정은 skip_multiqc=true 로 해서 MultiQC 리포트는 건너뛰어줘!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-k24",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_ataqv",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip Ataqv.",
+    "value": true
+   }
+  ],
+  "request": "Please run the ATAC-seq pipeline on dataset atac-k24, which is human (Homo sapiens) data, and set skip_ataqv=true so Ataqv is skipped."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-z22",
+  "language": "ko",
+  "params": [
+   {
+    "name": "cf_contamination_adjustment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Overwrite Control-FREEC contaminationAdjustement",
+    "value": true
+   }
+  ],
+  "request": "germ-z22 인간 WGS 데이터로 germline variant calling 돌리려고 하는데, Control-FREEC 쓸 때 cf_contamination_adjustment=true 로 설정해줘. 그러니까 Control-FREEC의 contaminationAdjustement 값을 true로 덮어쓰는 거야. 이 설정으로 파이프라인 구성 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k52",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   }
+  ],
+  "request": "chrom-k52 데이터셋으로 사람(human) ATAC-seq 분석 돌려줄 수 있어? 파라미터는 skip_multiqc=true 로 설정해서 MultiQC는 건너뛰어줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-k30",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_non_ribo_reads",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ files containing non-rRNA reads will be saved in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터 rna-k30 분석 돌려줘. rRNA 제거 단계에서 save_non_ribo_reads=true 로 설정해서 non-rRNA 리드가 담긴 중간 FastQ 파일도 results 디렉토리에 저장되게 해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-q32",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "For human scRNA-seq dataset sc-q32, please show me the pipeline help message and set show_hidden=true so the hidden parameters are displayed (run it with --help)."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-z88",
+  "language": "en",
+  "params": [
+   {
+    "name": "contaminant_screening",
+    "type": "string",
+    "enum": [
+     "kraken2",
+     "kraken2_bracken",
+     "sylph"
+    ],
+    "default": null,
+    "desc": "Tool to use for detecting contaminants in the selected screening reads - available options are 'sylph', 'kraken2', or 'kraken2_bracken'",
+    "value": "kraken2_bracken"
+   }
+  ],
+  "request": "Please run the bulk RNA-seq analysis for dataset rna-z88 (mouse, Mus musculus) and set contaminant_screening=kraken2_bracken so the screening reads are checked for contaminants with Kraken2 plus Bracken."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-q94",
+  "language": "ko",
+  "params": [
+   {
+    "name": "qcatch_n_partitions",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Number of partitions (max barcodes) for QCatch's empty_drops step.",
+    "value": 30
+   }
+  ],
+  "request": "sc-q94 데이터셋 사람(human) 단일세포 RNA-seq인데, QCatch 돌려서 빈 droplet 걸러내고 싶어. empty_drops 단계에서 qcatch_n_partitions=30 으로 설정해서 진행해줄 수 있어? 결과는 QC 요약이랑 같이 정리해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-z86",
+  "language": "ko",
+  "params": [
+   {
+    "name": "qcatch_n_partitions",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Number of partitions (max barcodes) for QCatch's empty_drops step.",
+    "value": 20
+   }
+  ],
+  "request": "sc-z86 인간 single-cell RNA-seq 데이터 QC 돌리려는데, QCatch로 empty_drops 단계 실행해줄래? qcatch_n_partitions=20 으로 설정해줘 (empty_drops 파티션 수, 즉 max barcodes). 결과 요약도 간단히 알려주면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "chrom-k27",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   }
+  ],
+  "request": "마우스 ATAC-seq 데이터 분석 돌리려고 하는데, 데이터셋 ID는 chrom-k27이야. 파이프라인 실행할 때 skip_picard_metrics=true로 설정해서 Picard CollectMultipleMetrics는 건너뛰어 줄 수 있어? 나머지는 기본값으로 해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k94",
+  "language": "ko",
+  "params": [
+   {
+    "name": "min_trimmed_reads",
+    "type": "integer",
+    "enum": null,
+    "default": 10000,
+    "desc": "Minimum number of trimmed reads below which samples are removed from further processing. Some downstream steps in the pipeline will fail if this threshold is too low.",
+    "value": 30000
+   }
+  ],
+  "request": "chrom-k94 사람(human) ATAC-seq 데이터 분석 파이프라인 돌려줄 수 있어? min_trimmed_reads=30000 으로 설정해줘. trimming 후 리드가 30000개 미만인 샘플은 이후 단계에서 빠지게 하고 싶어. 너무 낮으면 downstream 단계에서 에러 난다고 해서 그래."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-q62",
+  "language": "ko",
+  "params": [
+   {
+    "name": "qcatch_n_partitions",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Number of partitions (max barcodes) for QCatch's empty_drops step.",
+    "value": 30
+   }
+  ],
+  "request": "사람 single-cell RNA-seq 데이터 drop-q62 QC 돌리려고 하는데, QCatch 쓸 때 empty_drops 단계에서 qcatch_n_partitions=30 으로 설정해줄 수 있어? 파티션 수(max barcodes)를 30으로 맞추고 실행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-z13",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save the intermediate BAM files from the alignment step.",
+    "value": true
+   }
+  ],
+  "request": "Please run the ATAC-seq pipeline on human (Homo sapiens) samples for dataset chrom-z13 against GRCh38, and set save_align_intermeds=true so the intermediate BAM files from the alignment step are kept."
+ },
+ {
+  "split": "train",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-p52",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "Gene Velocyto"
+   }
+  ],
+  "request": "drop-p52 사람(human) 단일세포 RNA-seq 데이터 STARsolo로 돌리려고 하는데, star_feature=Gene Velocyto 로 설정해서 RNA velocity 매트릭스까지 뽑아줄 수 있어? 나머지는 기본값으로 해도 괜찮아."
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-v79",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_reference",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If generated by the pipeline save the aligner index (e.g. BWA) in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "chrom-v79 데이터셋으로 사람(human, GRCh38) ATAC-seq 분석 돌리려고 하는데, 파이프라인에서 BWA 인덱스를 새로 만들면 결과 폴더에 같이 저장되게 save_reference=true 로 설정해줄 수 있어?"
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v37",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_bbsplit",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip BBSplit for removal of non-reference genome reads.",
+    "value": false
+   }
+  ],
+  "request": "tx-v37 사람 bulk RNA-seq 데이터 분석 돌려줘. 파이프라인 파라미터는 skip_bbsplit=false 로 설정해서 BBSplit으로 non-reference genome 리드 제거 단계 꼭 포함시켜줘."
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-k52",
+  "language": "en",
+  "params": [
+   {
+    "name": "min_reps_consensus",
+    "type": "integer",
+    "enum": null,
+    "default": 1,
+    "desc": "Number of biological replicates required from a given condition for a peak to contribute to a consensus peak.",
+    "value": 2
+   }
+  ],
+  "request": "Please run differential accessibility on our human ATAC-seq dataset acc-k52 (GRCh38). When building the consensus peak set, set min_reps_consensus to 2 so a peak only contributes if it shows up in at least 2 biological replicates of a given condition."
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-p55",
+  "language": "ko",
+  "params": [
+   {
+    "name": "clip_r1",
+    "type": "integer",
+    "enum": null,
+    "default": 0,
+    "desc": "Remove bp from the 5' end of read 1",
+    "value": 10
+   }
+  ],
+  "request": "마우스 WGS germline variant calling 돌리려고 하는데, 데이터셋 wgs-p55 전처리할 때 트리밍 설정 좀 해줘. clip_r1=10 으로 해서 read 1의 5' 끝에서 10bp 잘라내고, 그 다음에 정렬이랑 variant calling 진행해줄 수 있어?"
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-q39",
+  "language": "en",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "Please run single-cell RNA-seq quantification for human sample dataset cell-q39 with STARsolo. It's single-nucleus data, so set star_feature to GeneFull to count pre-mRNA reads."
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-p90",
+  "language": "en",
+  "params": [
+   {
+    "name": "deseq2_vst",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Use vst transformation instead of rlog with DESeq2.",
+    "value": false
+   }
+  ],
+  "request": "Please run differential accessibility analysis on my human ATAC-seq dataset chrom-p90 with DESeq2. Set deseq2_vst to false for the transformation step."
+ },
+ {
+  "split": "valid",
+  "category": "param_exact",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-q14",
+  "language": "ko",
+  "params": [
+   {
+    "name": "qcatch_n_partitions",
+    "type": "integer",
+    "enum": null,
+    "default": null,
+    "desc": "Number of partitions (max barcodes) for QCatch's empty_drops step.",
+    "value": 20
+   }
+  ],
+  "request": "sc-q14 데이터셋 사람 PBMC single-cell RNA-seq 분석하려고 하는데, QCatch 돌릴 때 qcatch_n_partitions=20 으로 설정해줄 수 있어? empty_drops 단계에서 쓰는 partition 수(max barcodes)야. 이 설정으로 QC 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-p17",
+  "language": "ko",
+  "params": [
+   {
+    "name": "deseq2_vst",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Use vst transformation instead of rlog with DESeq2.",
+    "value": false
+   }
+  ],
+  "request": "chrom-p17 사람 ATAC-seq 데이터 차등 접근성 분석 좀 해줄래? DESeq2 쓸 때 vst 변환 말고 예전처럼 rlog로 정규화해서 돌려줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-z45",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_bbsplit_reads",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, FastQ files split by reference will be saved in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "dna-z45 사람 WGS 데이터로 germline variant calling 돌리려고 하는데요, 레퍼런스별로 나눠진 FastQ 파일들도 결과 폴더에 그대로 저장되게 해주세요. 나중에 확인해보고 싶어서요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v83",
+  "language": "ko",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-v83 분석하려는데, 도움말 띄울 때 숨겨져 있는 옵션들도 같이 다 보이게 해서 알려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-p12",
+  "language": "ko",
+  "params": [
+   {
+    "name": "concatenate_vcfs",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Option for concatenating germline vcf-files.",
+    "value": true
+   }
+  ],
+  "request": "사람 전장 유전체 시퀀싱 데이터 wgs-p12로 germline variant calling 돌리려고 하는데, 결과로 나오는 germline VCF 파일들을 마지막에 하나로 이어 붙여서 받을 수 있게 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-z29",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 drop-z29 분석 돌려줄래? STAR나 CellRanger 정렬하다 나오는 중간 파일들도 지우지 말고 결과 폴더에 같이 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "chrom-q79",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_plot_fingerprint",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip deepTools plotFingerprint.",
+    "value": true
+   }
+  ],
+  "request": "쥐 ATAC-seq 데이터(chrom-q79) 분석 돌려줘. deepTools에서 fingerprint 그래프 그리는 단계는 그냥 건너뛰어 줘, 그건 필요 없어."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-p83",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   }
+  ],
+  "request": "tx-p83 사람 bulk RNA-seq 데이터 분석하려고 하는데, UMI 중복 제거(UMI-tools dedup) 하기 전에 primary alignment만 남겨서 진행해줄 수 있어? 멀티매핑이나 secondary는 빼고 돌렸으면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v80",
+  "language": "ko",
+  "params": [
+   {
+    "name": "use_gpu_ribodetector",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable GPU acceleration for ribodetector.",
+    "value": true
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터 tx-v80 분석하려고 하는데, 리보솜 RNA 걸러내는 ribodetector 단계에서 GPU 써서 좀 빠르게 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "acc-p22",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "마우스 ATAC-seq 데이터 acc-p22 분석 돌려줄 수 있어? 시간 아끼고 싶어서 FastQC 같은 읽기 품질 검사 단계는 건너뛰고 바로 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-z97",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running bulk RNA-seq on human samples for dataset bulk-z97 and want to go ahead with the analysis, but please leave out the read quality check step, since I've already looked at that."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-q86",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터(sc-q86) 분석 돌려줄래? 정렬 단계에서 STAR나 CellRanger가 만드는 중간 파일들도 지우지 말고 결과 폴더에 같이 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-p46",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_output_as_bam",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Saves output from mapping (if `--save_mapped`), Markduplicates & Baserecalibration as BAM file instead of CRAM",
+    "value": true
+   }
+  ],
+  "request": "wgs-p46 사람 전장유전체(WGS) 시퀀싱 데이터로 germline variant calling 돌려줘. 매핑이랑 중복 제거, 염기 재보정 결과는 CRAM 말고 그냥 BAM 파일로 저장되게 해줬으면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-p15",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-p15 분석 돌려줘. 빈 방울(empty droplet) 걸러내는 CellBender 단계는 이번엔 건너뛰고 나머지만 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k46",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_umi_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ and BAM files produced by UMI-tools are also saved in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on human samples, dataset tx-k46, with UMI-based deduplication. Please keep the in-between FastQ and BAM files that the UMI tools step makes and save them in the results folder too, not just the final outputs."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-p38",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "wgs-p38 사람 전장 유전체 데이터로 germline variant calling 돌리려는데, 파이프라인 옵션이 헷갈려서 그러는데 도움말을 줄인 거 말고 전체 자세한 버전으로 다 보여줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-k61",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_in_read_header",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Move UMIs from fastq read headers to a tag prior to deduplication.",
+    "value": true
+   }
+  ],
+  "request": "wgs-k61 마우스 전장 유전체 시퀀싱 데이터로 germline variant calling 돌려줄 수 있어? UMI가 fastq 리드 헤더에 붙어 있어서, 중복 제거하기 전에 그걸 태그로 옮겨서 처리해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-k45",
+  "language": "en",
+  "params": [
+   {
+    "name": "igenomes_ignore",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Do not load the iGenomes reference config.",
+    "value": true
+   }
+  ],
+  "request": "Hi, I need to run whole-genome germline variant calling on mouse samples for dataset germ-k45. Please don't use the iGenomes reference setup, I'll supply my own reference files instead. Can you set that up?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "acc-q19",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_preseq",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip Preseq.",
+    "value": false
+   }
+  ],
+  "request": "I have mouse ATAC-seq data under dataset acc-q19 and want to run the standard pipeline on it. Please make sure the library complexity estimation step still runs and isn't left out."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-v46",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_macs_pileup",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Instruct MACS2 to create bedGraph files normalised to signal per million reads.",
+    "value": true
+   }
+  ],
+  "request": "atac-v46 사람 ATAC-seq 데이터 분석 좀 도와줘요. 피크는 MACS2로 콜링할 건데, 백만 리드당 시그널로 정규화된 bedGraph 파일도 같이 만들어서 저장해 주세요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-z46",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_split_fastqs",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If set, publishes split FASTQ files. Intended for testing purposes.",
+    "value": true
+   }
+  ],
+  "request": "wgs-z46 사람 전장 유전체(WGS) 데이터로 germline variant calling 돌려주실 수 있나요? 테스트용으로 쓸 거라서, 중간에 쪼개진 FASTQ 파일들도 지우지 말고 결과 폴더에 같이 저장해 주세요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k42",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_quantification_merge",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cross-sample count merging. Runs tximport per-sample instead of merged, producing individual gene/transcript-level TSVs per sample. Skips SummarizedExperiment and RSEM merge counts. Useful for very large cohorts.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on human samples from dataset tx-k42. Please don't combine the counts across samples. I just want a separate gene-level and transcript-level table for each sample, and no merged matrix or summarized experiment object."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-q62",
+  "language": "ko",
+  "params": [
+   {
+    "name": "ignore_soft_clipped_bases",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Do not analyze soft clipped bases in the reads for GATK Mutect2.",
+    "value": true
+   }
+  ],
+  "request": "germ-q62 마우스 전체 유전체(WGS) 시퀀싱 데이터로 생식세포 변이 콜링 돌리려는데, GATK Mutect2 쓸 때 리드에서 양끝이 잘려나간(soft clip 된) 염기들은 아예 분석에 안 쓰도록 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "acc-z35",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_plot_fingerprint",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip deepTools plotFingerprint.",
+    "value": true
+   }
+  ],
+  "request": "I'm running ATAC-seq on mouse samples from dataset acc-z35 and need help setting up the pipeline. Please leave out the deepTools fingerprint plot step, I don't need that one."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-v76",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 sc-v76 분석 돌려주세요. 빈 방울(empty droplet) 걸러내는 CellBender 단계는 이번엔 건너뛰고 나머지만 진행해 주세요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-z76",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_gtf_transcript_filter",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip the 'transcript_id' checking component of the GTF filtering script used in the pipeline. Ensure the GTF file is valid.",
+    "value": true
+   }
+  ],
+  "request": "rna-z76 사람 bulk RNA-seq 데이터 분석 돌려줘. GTF 파일은 이미 문제 없는 걸로 확인했으니까, 파이프라인에서 GTF 거를 때 transcript ID 확인하는 단계는 그냥 건너뛰어줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "dna-k16",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_output_as_bam",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Saves output from mapping (if `--save_mapped`), Markduplicates & Baserecalibration as BAM file instead of CRAM",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running germline variant calling on whole-genome sequencing data from mouse samples, dataset dna-k16. Could you set up the pipeline so the alignment, duplicate marking and recalibration results are saved as BAM files rather than CRAM?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-z70",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   }
+  ],
+  "request": "I'm running ATAC-seq on human samples from dataset acc-z70. Please set up the pipeline, but leave out the Picard multiple metrics step since I don't need those extra QC stats."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-q33",
+  "language": "en",
+  "params": [
+   {
+    "name": "deseq2_vst",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Use vst transformation instead of rlog with DESeq2.",
+    "value": false
+   }
+  ],
+  "request": "I'm running differential accessibility on human ATAC-seq dataset atac-q33 with DESeq2. Please don't use the vst transformation for the normalized counts; stick with rlog instead."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-q91",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 chrom-q91 분석 돌려줄 수 있어? 파이프라인은 평소처럼 하되 MultiQC 리포트는 안 만들고 건너뛰어줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-k38",
+  "language": "en",
+  "params": [
+   {
+    "name": "use_gpu_ribodetector",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable GPU acceleration for ribodetector.",
+    "value": true
+   }
+  ],
+  "request": "I'm working on bulk RNA-seq from mouse liver samples, dataset rna-k38. Please run the ribosomal RNA removal step using the graphics card so it finishes faster."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-q75",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 drop-q75 분석하려는데, 빈 액적 걸러내는 CellBender 단계는 건너뛰고 나머지 파이프라인만 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-v26",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터(drop-v26) 분석 파이프라인 돌리려고 하는데, 이번엔 VDJ 데이터는 안 쓰고 cellranger multi로만 돌릴 거라서 VDJ 레퍼런스 만드는 단계는 그냥 건너뛰어줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v56",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-v56 분석 돌려줄래? STAR나 CellRanger 정렬하고 나오는 중간 파일들도 지우지 말고 결과 폴더에 같이 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-v43",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "I'm running single-cell RNA-seq on human PBMC samples, dataset sc-v43, and I need to see the pipeline's full help message. Could you pull it up and make sure it includes the hidden options that normally don't show up?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-z97",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_output_as_bam",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Saves output from mapping (if `--save_mapped`), Markduplicates & Baserecalibration as BAM file instead of CRAM",
+    "value": true
+   }
+  ],
+  "request": "Hi, I need to run germline variant calling on whole-genome sequencing data from our mouse samples, dataset wgs-z97. When you set up the run, please keep the aligned reads after duplicate marking and recalibration as BAM files rather than CRAM."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-q65",
+  "language": "en",
+  "params": [
+   {
+    "name": "use_parabricks_star",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Optionally accelerate STAR and MarkDuplicates with Parabricks",
+    "value": true
+   }
+  ],
+  "request": "Hi, I need to run bulk RNA-seq alignment and duplicate marking on human samples from dataset tx-q65. Can you set it up so the GPU-based Parabricks tools speed up the STAR alignment and duplicate marking steps?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z33",
+  "language": "en",
+  "params": [
+   {
+    "name": "stringtie_ignore_gtf",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Perform reference-guided de novo assembly of transcripts using StringTie i.e. dont restrict to those in GTF file.",
+    "value": true
+   }
+  ],
+  "request": "For dataset tx-z33, our human bulk RNA-seq samples need transcript assembly with StringTie. Please guide it with the reference annotation but don't limit it to the transcripts already listed there, so we can find novel ones too."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-p29",
+  "language": "en",
+  "params": [
+   {
+    "name": "build_only_index",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Only built references.",
+    "value": true
+   }
+  ],
+  "request": "For our human whole-genome germline variant calling project, dataset wgs-p29, please just get the reference genome files ready for now. I only want the references built, so don't run any alignment or variant calling yet."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-v41",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_merged_fastq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save FastQ files after merging re-sequenced libraries in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터 rna-v41 분석 돌려줘. 재시퀀싱한 라이브러리들은 하나로 합쳐서 처리하는 건데, 합친 FastQ 파일도 결과 폴더에 따로 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-z20",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on human samples, dataset rna-z20, and want to screen for contamination with Kraken2. Please keep the read-by-read classification results so I can look at which reads got assigned to which organism afterward."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-v26",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_split_fastqs",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If set, publishes split FASTQ files. Intended for testing purposes.",
+    "value": true
+   }
+  ],
+  "request": "wgs-v26 사람 전장 유전체 데이터로 germline variant calling 돌리려고 하는데요, 중간에 쪼개진 FASTQ 파일들도 지우지 말고 결과 폴더에 같이 저장되게 해주세요. 테스트용으로 확인해보고 싶어서요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-k58",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 atac-k58 분석 돌려줘. 정렬 안 된 리드도 나중에 확인해보고 싶으니까, 가능하면 STAR나 HISAT2, Salmon에서 정렬 안 된 리드들 따로 결과 폴더에 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-v55",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_consensus_peaks",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip consensus peak generation, annotation and counting.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터(chrom-v55) 분석 돌려주세요. 샘플별 피크 콜링까지만 하고, 샘플들 합쳐서 공통 피크 만들고 주석 달고 카운트하는 단계는 그냥 건너뛰어 주세요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-q69",
+  "language": "ko",
+  "params": [
+   {
+    "name": "bam_csi_index",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Create a CSI index for BAM files instead of the traditional BAI index. This will be required for genomes with larger chromosome sizes.",
+    "value": true
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터 rna-q69 분석 돌려줄래? BAM 파일 인덱스는 예전 BAI 말고 CSI 방식으로 만들어줘. 염색체 큰 경우에도 문제없게 하고 싶어서."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-z41",
+  "language": "ko",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "cell-z41 사람 단일세포 RNA-seq 데이터 분석하려는데, 도움말 띄울 때 숨겨져 있는 옵션들도 같이 다 보여줄 수 있어? 어떤 설정들이 있는지 전부 확인하고 싶어."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-k87",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "마우스 단일세포 RNA-seq 데이터 sc-k87 분석하려는데, 쓸 수 있는 옵션들이 너무 헷갈려서 그러는데 생략 없이 전부 자세하게 풀어서 도움말 보여줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k25",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on human samples, dataset tx-k25. Before removing duplicates using the UMIs, can you keep only the primary alignments so secondary hits don't get counted?"
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-z77",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 atac-z77 분석 돌려줄래? 정렬 안 된 리드도 버리지 말고 가능하면 결과 폴더에 따로 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-v59",
+  "language": "ko",
+  "params": [
+   {
+    "name": "joint_mutect2",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Runs Mutect2 in joint (multi-sample) mode for better concordance among variant calls of tumor samples from the same patient. Mutect2 outputs will be stored in a subfolder named with patient ID under `variant_calling/mutect2/` folder. Only a single normal sample per patient is allowed. Tumor-only mode is also supported.",
+    "value": true
+   }
+  ],
+  "request": "dna-v59 사람 전체 유전체(WGS) 데이터로 germline variant calling 돌리려고 하는데요, 같은 환자에서 나온 종양 샘플들은 Mutect2를 샘플별로 따로 돌리지 말고 한꺼번에 묶어서(공동 모드로) 돌려주세요. 그래야 샘플들 사이 variant 결과가 더 잘 맞을 것 같아서요. 결과는 환자 ID 이름으로 된 하위 폴더에 저장되게 해주세요."
+ },
+ {
+  "split": "train",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-v56",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_bbsplit",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip BBSplit for removal of non-reference genome reads.",
+    "value": false
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on mouse liver samples, dataset rna-v56. Please set up the analysis so it does not skip the step that filters out reads that don't come from the mouse reference genome, since I suspect some contamination."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z32",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_preseq",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip Preseq.",
+    "value": false
+   }
+  ],
+  "request": "tx-z32 사람 bulk RNA-seq 데이터 분석 돌려줘. 라이브러리 복잡도 확인하는 Preseq 단계도 건너뛰지 말고 꼭 포함해서 진행해줘."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-k27",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 drop-k27 분석해 주세요. 빈 드롭릿 걸러내는 CellBender 단계는 이번엔 건너뛰고 나머지 과정만 돌려주세요."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k64",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터(chrom-k64) 분석 돌려주세요. 시간 아끼고 싶어서 Picard로 돌리는 여러 가지 품질 지표 계산은 그냥 건너뛰고 나머지만 진행해 주세요."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-k86",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "I'm running single-cell RNA-seq on human samples, dataset drop-k86, and need the full help message for the pipeline. Please make sure it also lists the hidden options that normally don't show up, so I can see everything I can tweak."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-q29",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   }
+  ],
+  "request": "bulk-q29 사람 bulk RNA-seq 데이터로 오염 체크하려고 Kraken2 돌리는데, 리드 하나하나가 어떤 분류로 배정됐는지도 결과 파일로 따로 저장해줄 수 있어?"
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "chrom-p28",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "마우스 ATAC-seq 데이터 chrom-p28 분석 돌려줄 수 있어? 시간 아끼려고 FastQC 품질검사 단계는 그냥 건너뛰고 나머지만 진행해줘."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-p86",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   }
+  ],
+  "request": "For human bulk RNA-seq dataset bulk-p86, please run the contamination check and make sure you keep the read-by-read species assignments from Kraken2 so I can look at them afterward."
+ },
+ {
+  "split": "valid",
+  "category": "param_natural",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-z41",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_in_read_header",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Move UMIs from fastq read headers to a tag prior to deduplication.",
+    "value": true
+   }
+  ],
+  "request": "germ-z41 마우스 전장 유전체(WGS) 시퀀싱 데이터로 germline variant calling 돌리려고 하는데요, UMI가 fastq 리드 헤더에 들어 있어서 중복 제거하기 전에 그걸 태그로 옮겨서 처리해줄 수 있어요?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-k37",
+  "language": "en",
+  "params": [
+   {
+    "name": "contaminant_screening",
+    "type": "string",
+    "enum": [
+     "kraken2",
+     "kraken2_bracken",
+     "sylph"
+    ],
+    "default": null,
+    "desc": "Tool to use for detecting contaminants in the selected screening reads - available options are 'sylph', 'kraken2', or 'kraken2_bracken'",
+    "value": "kraken2_bracken"
+   }
+  ],
+  "request": "For my human bulk RNA-seq dataset bulk-k37, please screen the reads for contaminants using Kraken2 together with Bracken for abundance estimation."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-k87",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "drop-k87 사람 single-cell RNA-seq 데이터인데, 핵(nucleus) 유래라서 pre-mRNA까지 같이 카운트하고 싶어. STAR로 돌릴 때 인트론 포함해서 전체 유전자 영역 기준으로 정량하는 옵션으로 설정해줄래?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-k55",
+  "language": "ko",
+  "params": [
+   {
+    "name": "kb_workflow",
+    "type": "string",
+    "enum": [
+     "standard",
+     "lamanno",
+     "nac"
+    ],
+    "default": "standard",
+    "desc": "Type of workflow. Use `nac` for an index type that can quantify nascent and mature RNA. Use `lamanno` for RNA velocity based on La Manno et al. 2018 logic. (default: standard)",
+    "value": "nac"
+   }
+  ],
+  "request": "cell-k55 마우스 단일세포 RNA-seq 데이터인데, kb-python으로 nascent랑 mature RNA를 같이 정량하고 싶어. 이런 인덱스 타입 쓰는 워크플로우로 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-p31",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "cell-p31 데이터는 사람 single-nucleus RNA-seq인데, STARsolo로 돌릴 때 pre-mRNA까지 카운트에 포함되게 하려면 어떤 feature 정량 방식으로 설정해야 해? intron 리드까지 같이 세는 걸로 알려줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v26",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "Gene Velocyto"
+   }
+  ],
+  "request": "사람 single-cell RNA-seq 데이터(cell-v26)로 RNA velocity 분석하려고 하는데, STAR로 정량할 때 velocity 행렬 만들려면 어떤 feature 방식으로 돌려야 해? Gene Velocyto로 하면 되나?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v95",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "percentile"
+   }
+  ],
+  "request": "For our human bulk RNA-seq dataset tx-v95, I need to collapse PCR duplicates using UMIs. Can you set it to use the percentile method for grouping reads with similar but non-identical UMIs at the same mapping position?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-k17",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "sc-k17 마우스 single-cell RNA-seq 데이터 STARsolo로 돌릴 건데, 이게 pre-mRNA까지 같이 세야 하는 single-nucleus 샘플이라서 정량 방식을 인트론 포함해서 전체 유전자 영역 기준으로 세는 옵션으로 설정하고 싶어. 어떤 값 써야 해?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-k31",
+  "language": "ko",
+  "params": [
+   {
+    "name": "ascat_genome",
+    "type": "string",
+    "enum": [
+     "hg19",
+     "hg38"
+    ],
+    "default": null,
+    "desc": "ASCAT genome.",
+    "value": "hg19"
+   }
+  ],
+  "request": "germ-k31 데이터로 사람 WGS germline variant calling 돌리려고 하는데, ASCAT 쓸 때 레퍼런스 게놈은 hg19로 맞춰서 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-z20",
+  "language": "en",
+  "params": [
+   {
+    "name": "ascat_genome",
+    "type": "string",
+    "enum": [
+     "hg19",
+     "hg38"
+    ],
+    "default": null,
+    "desc": "ASCAT genome.",
+    "value": "hg38"
+   }
+  ],
+  "request": "For dataset wgs-z20, our human whole-genome germline variant calling run needs the reference build for the ASCAT copy number step. Please set it to hg38."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-q54",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "percentile"
+   }
+  ],
+  "request": "bulk-q54 사람 bulk RNA-seq 데이터 분석 중인데, UMI-tools로 중복 제거할 때 비슷한 UMI들을 묶어서 read group 정하는 방식으로 percentile 방법 쓰고 싶어. 이거 어떻게 설정하면 돼?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-k33",
+  "language": "ko",
+  "params": [
+   {
+    "name": "kb_workflow",
+    "type": "string",
+    "enum": [
+     "standard",
+     "lamanno",
+     "nac"
+    ],
+    "default": "standard",
+    "desc": "Type of workflow. Use `nac` for an index type that can quantify nascent and mature RNA. Use `lamanno` for RNA velocity based on La Manno et al. 2018 logic. (default: standard)",
+    "value": "nac"
+   }
+  ],
+  "request": "drop-k33 사람 단일세포 RNA-seq 데이터인데, kb-python으로 nascent랑 mature RNA를 둘 다 정량하고 싶어. 이럴 때 어떤 워크플로우 타입으로 돌려야 해?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-z52",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "adjacency"
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터 rna-z52 분석하려고 하는데, UMI-tools에서 비슷한 UMI들을 묶어서 read 그룹 정할 때 adjacency 방식으로 설정해줄 수 있어? 같은 위치에 매핑된 read 중에서 UMI가 살짝 다른 것들도 합쳐지게 하고 싶어."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-v64",
+  "language": "ko",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "SR"
+   }
+  ],
+  "request": "rna-v64 마우스 bulk RNA-seq 데이터인데, Salmon 돌릴 때 메타에 적힌 strandedness로 자동 추정된 library type 말고 내가 직접 지정해서 덮어쓰고 싶어. single-end에 reverse strand인 SR로 설정하려면 어떤 값으로 해야 돼?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-z96",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_location",
+    "type": "string",
+    "enum": [
+     "read1",
+     "read2",
+     "per_read",
+     "index1",
+     "index2",
+     "per_index"
+    ],
+    "default": null,
+    "desc": "Location of the UMI(s) to be extracted with fastp.",
+    "value": "index1"
+   }
+  ],
+  "request": "germ-z96 마우스 WGS germline variant calling 파이프라인 돌리려고 하는데, fastp로 UMI 뽑을 때 UMI 위치를 index1으로 잡아서 처리해줄 수 있어? 그 설정으로 전처리부터 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-k12",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "IU"
+   }
+  ],
+  "request": "For the mouse bulk RNA-seq dataset tx-k12, I want to override the library type that Salmon infers from the strandedness in the metadata. Can you set it to inward-facing, unstranded paired-end reads (IU) for quantification?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-p28",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "cluster"
+   }
+  ],
+  "request": "For bulk-p28, my mouse bulk RNA-seq data with UMIs, please run UMI-tools deduplication and group reads that share a mapping position by clustering similar but non-identical UMIs together."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-k68",
+  "language": "en",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "For dataset sc-k68, my human single-nucleus RNA-seq reads need pre-mRNA counts included when I run STARsolo. Which feature quantification type should I pick so intronic reads get counted too?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-p69",
+  "language": "ko",
+  "params": [
+   {
+    "name": "kb_workflow",
+    "type": "string",
+    "enum": [
+     "standard",
+     "lamanno",
+     "nac"
+    ],
+    "default": "standard",
+    "desc": "Type of workflow. Use `nac` for an index type that can quantify nascent and mature RNA. Use `lamanno` for RNA velocity based on La Manno et al. 2018 logic. (default: standard)",
+    "value": "nac"
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터(drop-p69) kb-python으로 돌릴 건데, 새로 만들어지는 nascent RNA랑 성숙 mRNA를 같이 정량할 수 있는 nac 방식 워크플로우로 처리해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-k27",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "ISR"
+   }
+  ],
+  "request": "For human bulk RNA-seq dataset bulk-k27, please quantify with Salmon and force the library type to ISR (inward, stranded, read 1 from reverse strand) instead of letting it be inferred from the strandedness in the sample metadata."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-v42",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "Gene Velocyto"
+   }
+  ],
+  "request": "cell-v42 마우스 단일세포 RNA-seq 데이터로 RNA velocity 분석하려고 하는데, STAR로 정량할 때 Gene Velocyto 방식으로 돌리면 될까? velocity 매트릭스까지 같이 뽑고 싶어."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-z24",
+  "language": "en",
+  "params": [
+   {
+    "name": "umi_location",
+    "type": "string",
+    "enum": [
+     "read1",
+     "read2",
+     "per_read",
+     "index1",
+     "index2",
+     "per_index"
+    ],
+    "default": null,
+    "desc": "Location of the UMI(s) to be extracted with fastp.",
+    "value": "read2"
+   }
+  ],
+  "request": "For our human WGS germline variant calling run on dataset wgs-z24, the UMIs are in the second read of each pair. Can you set fastp to pull them from read 2 before alignment?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v20",
+  "language": "ko",
+  "params": [
+   {
+    "name": "kb_workflow",
+    "type": "string",
+    "enum": [
+     "standard",
+     "lamanno",
+     "nac"
+    ],
+    "default": "standard",
+    "desc": "Type of workflow. Use `nac` for an index type that can quantify nascent and mature RNA. Use `lamanno` for RNA velocity based on La Manno et al. 2018 logic. (default: standard)",
+    "value": "nac"
+   }
+  ],
+  "request": "cell-v20 데이터셋 사람 단일세포 RNA-seq 데이터인데, kb-python으로 돌릴 때 nascent RNA랑 mature RNA를 둘 다 정량할 수 있는 인덱스 타입으로 분석하고 싶어. 이거 어떤 워크플로우 쓰면 돼?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-z55",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_location",
+    "type": "string",
+    "enum": [
+     "read1",
+     "read2",
+     "per_read",
+     "index1",
+     "index2",
+     "per_index"
+    ],
+    "default": null,
+    "desc": "Location of the UMI(s) to be extracted with fastp.",
+    "value": "per_read"
+   }
+  ],
+  "request": "dna-z55 사람 WGS 데이터로 germline variant calling 돌릴 건데, fastp로 UMI 뽑을 때 UMI가 각 read 안에 들어있는 걸로 처리하고 싶어. 이럴 때 UMI 위치 옵션을 어떤 걸로 설정하면 돼?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-k93",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "adjacency"
+   }
+  ],
+  "request": "bulk-k93 마우스 bulk RNA-seq 데이터 UMI 중복 제거할 때 UMI-tools에서 비슷한 UMI들을 묶어서 read group 만드는 방식을 adjacency 방법으로 설정해서 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-p97",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "percentile"
+   }
+  ],
+  "request": "tx-p97 사람 bulk RNA-seq 데이터인데, UMI-tools로 중복 제거할 때 비슷한 UMI들을 묶는 방식을 percentile 방법으로 설정해서 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-z65",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_out_format",
+    "type": "string",
+    "enum": [
+     "json",
+     "tab",
+     "vcf"
+    ],
+    "default": "vcf",
+    "desc": "VEP output-file format.",
+    "value": "tab"
+   }
+  ],
+  "request": "마우스 전장 유전체(WGS) germline variant calling 돌리고 있는데, wgs-z65 데이터셋 VEP 결과 파일은 탭으로 구분된 tab 형식으로 뽑아줄 수 있어? 그렇게 설정해서 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-p46",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "cell-p46 사람 single-nucleus RNA-seq 데이터인데, STARsolo 돌릴 때 pre-mRNA까지 같이 카운트하려면 어떤 feature 타입으로 정량화해야 해? 인트론 리드도 포함되게 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z38",
+  "language": "ko",
+  "params": [
+   {
+    "name": "contaminant_screening",
+    "type": "string",
+    "enum": [
+     "kraken2",
+     "kraken2_bracken",
+     "sylph"
+    ],
+    "default": null,
+    "desc": "Tool to use for detecting contaminants in the selected screening reads - available options are 'sylph', 'kraken2', or 'kraken2_bracken'",
+    "value": "sylph"
+   }
+  ],
+  "request": "tx-z38 사람 bulk RNA-seq 데이터인데, 리드에 오염 있는지 확인하려고 해. sylph로 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-z74",
+  "language": "ko",
+  "params": [
+   {
+    "name": "group_by_umi_strategy",
+    "type": "string",
+    "enum": [
+     "Identity",
+     "Edit",
+     "Adjacency",
+     "Paired"
+    ],
+    "default": "Adjacency",
+    "desc": "Default strategy for fgbio UMI-based consensus read generation",
+    "value": "Edit"
+   }
+  ],
+  "request": "wgs-z74 사람 전장 유전체(WGS) 데이터로 germline variant calling 돌리려는데, fgbio로 UMI 기반 consensus read 만들 때 UMI 그룹핑 기본 전략으로 뭐 쓰는 게 좋아? 기본값으로 쓰는 방식 이름만 알려줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-q73",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "percentile"
+   }
+  ],
+  "request": "For dataset tx-q73, our human bulk RNA-seq samples have UMIs, and I want to collapse reads with similar but not identical UMIs at the same mapping position using the percentile approach in UMI-tools. Can you set up the deduplication that way?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-v80",
+  "language": "en",
+  "params": [
+   {
+    "name": "ribo_removal_tool",
+    "type": "string",
+    "enum": [
+     "sortmerna",
+     "ribodetector",
+     "bowtie2"
+    ],
+    "default": "sortmerna",
+    "desc": "Tool to use for rRNA removal.",
+    "value": "bowtie2"
+   }
+  ],
+  "request": "For dataset rna-v80, our bulk RNA-seq data from human samples, please run the rRNA removal step using bowtie2."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-q79",
+  "language": "ko",
+  "params": [
+   {
+    "name": "ascat_genome",
+    "type": "string",
+    "enum": [
+     "hg19",
+     "hg38"
+    ],
+    "default": null,
+    "desc": "ASCAT genome.",
+    "value": "hg38"
+   }
+  ],
+  "request": "wgs-q79 마우스 전장유전체(WGS) 데이터로 germline variant calling 돌리려고 하는데, 카피넘버 분석에 쓰는 ASCAT에는 어떤 게놈 버전으로 지정해야 해? hg38로 하면 되는지 알려줘."
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-v49",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "SF"
+   }
+  ],
+  "request": "For dataset bulk-v49, our human bulk RNA-seq samples are single-end and stranded forward, and I want to override the library type that Salmon would infer from the strandedness in the sample metadata. Which library type code should I give Salmon for this?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-v86",
+  "language": "ko",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "IS"
+   }
+  ],
+  "request": "rna-v86 마우스 bulk RNA-seq 데이터 Salmon으로 quantification 돌릴 건데, strandedness 정보로 자동 추정된 library type 말고 내가 직접 지정해서 덮어쓰고 싶어. 이 경우 inward 방향 paired-end에 unstranded인 타입이면 어떤 값 넣어야 해?"
+ },
+ {
+  "split": "train",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-v64",
+  "language": "ko",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "MSR"
+   }
+  ],
+  "request": "bulk-v64 사람 bulk RNA-seq 데이터 돌리는 중인데, Salmon 정량할 때 meta에 적힌 strandedness로 추정된 library type 말고 내가 직접 MSR로 덮어쓰고 싶어. 이렇게 설정하려면 어떻게 하면 돼?"
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-p52",
+  "language": "ko",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "MS"
+   }
+  ],
+  "request": "bulk-p52 마우스 bulk RNA-seq 데이터인데, Salmon 돌릴 때 메타에 적힌 strandedness로 추정된 library type 말고 내가 직접 MS로 덮어써서 quant 하고 싶어. 이거 어떻게 지정하면 돼?"
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-q28",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "MSF"
+   }
+  ],
+  "request": "For dataset rna-q28, our human bulk RNA-seq reads are mate-paired with the stranded orientation set to MSF, so please override the library type that Salmon infers from the sample strandedness and quantify with that setting instead."
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-k96",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "cluster"
+   }
+  ],
+  "request": "tx-k96 마우스 bulk RNA-seq 데이터 UMI-tools로 중복 제거할 때, 비슷한 UMI들을 하나로 묶어서 read group 정하는 방식을 cluster로 하고 싶은데 이 설정 어떻게 지정하면 돼?"
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-q65",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "A"
+   }
+  ],
+  "request": "For dataset tx-q65, my bulk RNA-seq from mouse, I want Salmon to ignore the strandedness in the sample metadata and just detect the library type automatically. What setting should I use for that?"
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "cell-v57",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "Gene Velocyto"
+   }
+  ],
+  "request": "생쥐 single-cell RNA-seq 데이터(cell-v57)로 RNA velocity 분석하려고 하는데, STARsolo에서 어떤 feature 정량 방식으로 돌려야 해? velocity 행렬이 같이 나오는 걸로 알려줘."
+ },
+ {
+  "split": "valid",
+  "category": "param_tool",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-p46",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "unique"
+   }
+  ],
+  "request": "For dataset rna-p46, our bulk RNA-seq from mouse liver, I want to deduplicate UMIs but keep it simple: group reads at the same mapping position only when their UMIs are exactly identical, with no merging of similar UMIs. Which grouping method should I use?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v74",
+  "language": "ko",
+  "params": [
+   {
+    "name": "star_ignore_sjdbgtf",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "When using pre-built STAR indices do not re-extract and use splice junctions from the GTF file.",
+    "value": true
+   }
+  ],
+  "request": "tx-v74 사람 bulk RNA-seq 데이터 STAR로 정렬하려는데, 미리 만들어둔 index 쓸 거라서 GTF에서 splice junction 다시 뽑지 않게 해줘. star_ignore_gtf=true 로 설정해서 파이프라인 돌려줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z89",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running bulk RNA-seq on human samples, dataset tx-z89, and want to check for contamination before differential expression. Please run the Kraken2 screening step with save_kraken_assign=true so I get the read-by-read classifications, then summarize any non-human hits."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-k10",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   }
+  ],
+  "request": "tx-k10 마우스 bulk RNA-seq 데이터 분석 파이프라인 돌리려는데, 옵션이 너무 많아서 헷갈리네요. helpfull=true 로 전체 도움말 좀 자세하게 보여줄 수 있어요?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-v44",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_linting",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip linting checks during FASTQ preprocessing and filtering.",
+    "value": true
+   }
+  ],
+  "request": "tx-v44 사람 bulk RNA-seq 데이터 분석 좀 도와줘. FASTQ 전처리랑 필터링 할 때 skip_lint=true 로 설정해서 린팅 체크는 건너뛰고 돌려줄래?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-q87",
+  "language": "ko",
+  "params": [
+   {
+    "name": "joint_germline",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Turn on the joint germline variant calling for GATK haplotypecaller",
+    "value": true
+   }
+  ],
+  "request": "germ-q87 사람 WGS 데이터로 germline variant calling 돌려줘. GATK HaplotypeCaller 쓰고, joint_germ=true 로 설정해서 joint calling 켜줘. 결과는 VCF로 부탁!"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-p85",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_biotype_qc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip additional featureCounts process for biotype QC. Has no effect under `--use_rustqc` (experimental).",
+    "value": true
+   }
+  ],
+  "request": "tx-p85 마우스 bulk RNA-seq 데이터 분석 돌려줘. 이번엔 biotype 확인용 featureCounts는 필요 없으니까 skip_biotype=true 로 설정해서 파이프라인 실행해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k50",
+  "language": "ko",
+  "params": [
+   {
+    "name": "use_gpu_ribodetector",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable GPU acceleration for ribodetector.",
+    "value": true
+   }
+  ],
+  "request": "tx-k50 사람 bulk RNA-seq 데이터 전처리 돌려줘. 리보좀 RNA 제거는 ribodetector로 할 건데 gpu_ribodetect=true 로 해서 GPU로 돌려줘. 끝나면 QC 결과도 간단히 요약해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-z29",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_dbnsfp",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable the use of the VEP dbNSFP plugin.",
+    "value": true
+   }
+  ],
+  "reject": "exact name present",
+  "request": "germ-z29 사람 WGS germline variant calling 돌려줘. 어노테이션은 VEP로 할 건데 dbnsfp_plugin=true 로 설정해서 dbNSFP 플러그인도 같이 써줘. 끝나면 결과 VCF 요약도 간단히 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-k92",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_pseudo_alignment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip all of the pseudoalignment-based processes within the pipeline.",
+    "value": true
+   }
+  ],
+  "request": "rna-k92 데이터셋으로 사람 bulk RNA-seq 분석 돌리려고 하는데, skip_pseudo=true 로 해서 pseudoalignment 쪽 과정은 전부 건너뛰고 파이프라인 실행해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-v12",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   }
+  ],
+  "request": "Please run the ATAC-seq pipeline on our human samples, dataset chrom-v12, aligned to GRCh38 and with peaks called by MACS2. Set skip_mqc=true because I don't need the MultiQC report this time."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-k65",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_merged_fastq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save FastQ files after merging re-sequenced libraries in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "tx-k65 사람 bulk RNA-seq 데이터 돌려줘. 재시퀀싱한 라이브러리들 합쳐서 처리해야 하는데, save_merge_fq=true 로 해서 머지된 fastq도 results 폴더에 남겨줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-v94",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_cache_preflight_check",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Force preflight check for local VEP cache download",
+    "value": true
+   }
+  ],
+  "request": "dna-v94 사람 WGS 데이터로 germline variant calling 돌려줄래? 어노테이션은 VEP 쓸 거라서 vep_cache_precheck=true 로 설정해서 로컬 캐시 다운로드 전에 먼저 점검하게 해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "drop-z76",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running single-cell RNA-seq on human PBMC samples (dataset drop-z76) and need help setting up the cellranger multi pipeline. We have no VDJ data for this run, so please use skip_vdjref=true so it doesn't try to build the VDJ reference. Can you walk me through the remaining steps?"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-p56",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_umi_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ and BAM files produced by UMI-tools are also saved in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "tx-p56 사람 bulk RNA-seq 데이터 nf-core/rnaseq로 돌려줄 수 있어? UMI-tools 쓰는 거고, 중간 FastQ랑 BAM 파일도 결과 폴더에 같이 남겨줘. 옵션은 save_umi_inter=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-k54",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "sc-k54 사람 single-cell RNA-seq 데이터 분석 좀 돌려줄래? 리포트는 필요 없어서 skip_mqc=true 로 설정해줘. QC랑 클러스터링, 마커 유전자까지만 뽑아주면 돼."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v97",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   }
+  ],
+  "request": "cell-v97 사람 단일세포 RNA-seq 데이터 분석 파이프라인 돌려줄래? STAR랑 CellRanger 중간 정렬 파일도 결과에 같이 남겨줬으면 해서 save_aln_inter=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-q37",
+  "language": "ko",
+  "params": [
+   {
+    "name": "trim_nextseq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Removing poly-G tails.",
+    "value": true
+   }
+  ],
+  "request": "wgs-q37 사람 WGS 데이터로 germline variant calling 돌려줄 수 있어? 전처리할 때 poly-G tail 제거하고 싶어서 trim_nxtseq=true 로 설정해줘. 나머지는 기본값으로 해도 괜찮아."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-z69",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_dbnsfp",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable the use of the VEP dbNSFP plugin.",
+    "value": true
+   }
+  ],
+  "request": "germ-z69 인간 WGS 데이터로 germline variant calling 돌리려고 하는데, 파이프라인 세팅 좀 부탁해. VEP 주석 달 때 dbNSFP 플러그인도 쓰고 싶어서 vep_dbnsp=true 로 넣어줘. 나머지는 기본값으로 가도 돼."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-z53",
+  "language": "ko",
+  "params": [
+   {
+    "name": "mosdepth_fast_mode",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Enable Mosdepth fast mode for whole-genome coverage calculations.",
+    "value": false
+   }
+  ],
+  "request": "germ-z53 사람 WGS 데이터로 germline variant calling 돌리려는데 도와줄 수 있어? 커버리지는 mosdepth로 계산할 거고 mosdepth_fast=false 로 설정해줘. 전체 파이프라인 순서도 간단히 알려주면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-p12",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   }
+  ],
+  "request": "tx-p12 사람 bulk RNA-seq 데이터 분석 파이프라인 돌려줄 수 있어? UMI-tools dedup 하기 전에 primary alignment만 남기고 싶어서 umi_dedup_primary=true 로 설정해줘. 나머지는 기본값이면 돼."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z38",
+  "language": "ko",
+  "params": [
+   {
+    "name": "use_gpu_ribodetector",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable GPU acceleration for ribodetector.",
+    "value": true
+   }
+  ],
+  "request": "tx-z38 사람 bulk RNA-seq 데이터 리보솜 RNA 제거 단계 돌려줘. ribodetector 쓸 건데 gpu_ribodetect=true 로 해서 GPU로 빠르게 돌아가게 부탁해!"
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-q30",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   }
+  ],
+  "request": "Hi, I need to run ATAC-seq peak calling on our human samples from dataset acc-q30 (GRCh38). Please set skip_mqc=true so the MultiQC report isn't generated, and send me the peak files and fragment size plots when it's done."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-p87",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "cell-p87 사람 단일세포 RNA-seq 데이터 분석 파이프라인 돌려줘. 리포트는 필요 없어서 skip_mqc=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-p76",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_merged_fastq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save FastQ files after merging re-sequenced libraries in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "rna-p76 사람 bulk RNA-seq 데이터 분석 돌려줘. 재시퀀싱한 라이브러리들 합친 fastq도 결과 폴더에 남겨줬으면 해서 save_merge_fq=true 로 설정해줘."
+ },
+ {
+  "split": "train",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-k19",
+  "language": "en",
+  "params": [
+   {
+    "name": "stringtie_ignore_gtf",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Perform reference-guided de novo assembly of transcripts using StringTie i.e. dont restrict to those in GTF file.",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running bulk RNA-seq on human samples from dataset bulk-k19 and want to do reference-guided de novo transcript assembly with StringTie so it isn't limited to just the transcripts in the GTF. Please set stringtie_ignore_gt=true and kick off the pipeline."
+ },
+ {
+  "split": "valid",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-p31",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "adjacency"
+   }
+  ],
+  "request": "Hi, I'm running bulk RNA-seq on human samples (dataset rna-p31) with UMIs and need to deduplicate before quantification. Can you set up the pipeline with umi_group_meth=adjacency so reads at the same mapping position with similar UMIs get merged? Thanks!"
+ },
+ {
+  "split": "valid",
+  "category": "param_invalid",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-p84",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_include_fasta",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Allow usage of fasta file for annotation with VEP",
+    "value": true
+   }
+  ],
+  "request": "wgs-p84 쥐(mouse) 전장 유전체 데이터로 germline variant calling 돌려줘. 주석은 VEP로 달 건데 vep_fasta=true 로 설정해서 fasta 파일도 같이 쓰게 해줄래?"
+ },
+ {
+  "split": "valid",
+  "category": "param_invalid",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-v78",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "Hi, I'm running single-cell RNA-seq analysis on human PBMC data, dataset cell-v78, and need the pipeline's help message with all the advanced options listed. Can you show me the help output with show_hiden=true so the hidden parameters appear too?"
+ },
+ {
+  "split": "valid",
+  "category": "param_invalid",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z55",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "tx-z55 사람 bulk RNA-seq 데이터 분석 돌려줘. 시간 없어서 QC는 건너뛰고 싶은데 skip_fqc=true 로 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-z33",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   },
+   {
+    "name": "fail_on_low_mapped_reads",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Fail the run for samples with a mapping rate below --min_mapped_reads, instead of only skipping them.",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on mouse liver samples, dataset tx-z33. Please keep the read-by-read Kraken2 classifications for each sample, and make the run fail outright if any sample's mapping rate falls below the minimum mapped reads threshold, rather than just quietly skipping it."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "dna-p93",
+  "language": "ko",
+  "params": [
+   {
+    "name": "joint_mutect2",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Runs Mutect2 in joint (multi-sample) mode for better concordance among variant calls of tumor samples from the same patient. Mutect2 outputs will be stored in a subfolder named with patient ID under `variant_calling/mutect2/` folder. Only a single normal sample per patient is allowed. Tumor-only mode is also supported.",
+    "value": true
+   },
+   {
+    "name": "umi_location",
+    "type": "string",
+    "enum": [
+     "read1",
+     "read2",
+     "per_read",
+     "index1",
+     "index2",
+     "per_index"
+    ],
+    "default": null,
+    "desc": "Location of the UMI(s) to be extracted with fastp.",
+    "value": "per_read"
+   }
+  ],
+  "request": "dna-p93 데이터셋으로 마우스 whole-genome germline variant calling 돌리려고 하는데요, 같은 개체에서 나온 종양 샘플들은 Mutect2를 여러 샘플 같이 돌리는 joint 방식으로 해서 결과가 환자 ID 폴더별로 저장되게 해주세요. 그리고 UMI는 fastp로 뽑을 건데 각 read마다 따로 들어 있는 걸로 처리해 주세요."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "mouse",
+  "dataset_id": "chrom-z71",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   },
+   {
+    "name": "save_macs_pileup",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Instruct MACS2 to create bedGraph files normalised to signal per million reads.",
+    "value": true
+   },
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save the intermediate BAM files from the alignment step.",
+    "value": true
+   }
+  ],
+  "request": "For my mouse ATAC-seq dataset chrom-z71, please run the pipeline without generating the MultiQC report, keep the intermediate BAM files from the alignment step, and have MACS2 write out bedGraph pileup tracks normalized to signal per million reads."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-k90",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   },
+   {
+    "name": "sentieon_consensus",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Generate consensus reads with Sentieon dedup rather than choosing one best read.",
+    "value": true
+   },
+   {
+    "name": "save_output_as_bam",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Saves output from mapping (if `--save_mapped`), Markduplicates & Baserecalibration as BAM file instead of CRAM",
+    "value": true
+   }
+  ],
+  "request": "dna-k90 인간 WGS 데이터로 germline variant calling 돌리려고 하는데, 먼저 전체 도움말을 자세하게 다 보여주고, Sentieon dedup 할 때는 베스트 리드 하나만 고르지 말고 consensus 리드로 만들어줘. 그리고 mapping이랑 markduplicates, 재보정(BQSR) 결과는 CRAM 말고 BAM 파일로 저장되게 설정해줄래?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-v26",
+  "language": "ko",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   },
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "마우스 single-cell RNA-seq 데이터(sc-v26) 돌리려는데, 도움말 켤 때 숨겨진 옵션들까지 다 보이게 해주고, STAR 정량은 pre-mRNA까지 카운트하는 방식(GeneFull)으로 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-p57",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_umi_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ and BAM files produced by UMI-tools are also saved in the results directory.",
+    "value": true
+   },
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   }
+  ],
+  "request": "For my human bulk RNA-seq dataset bulk-p57, please run the UMI-tools deduplication using only primary alignments, and keep the intermediate FastQ and BAM files that UMI-tools generates in the results folder so I can inspect them."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k74",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_preseq",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Skip Preseq.",
+    "value": false
+   },
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC.",
+    "value": true
+   },
+   {
+    "name": "deseq2_vst",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Use vst transformation instead of rlog with DESeq2.",
+    "value": false
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 chrom-k74 분석 돌려줘. Preseq는 건너뛰지 말고 그대로 실행하고, MultiQC는 스킵해줘. 그리고 DESeq2에서는 vst 변환 말고 rlog 쓰는 걸로 해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "germ-p20",
+  "language": "ko",
+  "params": [
+   {
+    "name": "mosdepth_fast_mode",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Enable Mosdepth fast mode for whole-genome coverage calculations.",
+    "value": false
+   },
+   {
+    "name": "filter_vcfs",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable filtering of VCFs with bcftools view",
+    "value": true
+   }
+  ],
+  "request": "germ-p20 데이터셋으로 사람 전장 유전체(WGS) germline variant calling 돌리려고 하는데요, 커버리지는 Mosdepth를 fast mode 없이 정상 모드로 계산해 주시고, 최종 VCF는 bcftools view로 필터링까지 해서 뽑아주세요."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-z85",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   },
+   {
+    "name": "skip_plot_fingerprint",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip deepTools plotFingerprint.",
+    "value": true
+   },
+   {
+    "name": "save_macs_pileup",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Instruct MACS2 to create bedGraph files normalised to signal per million reads.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 acc-z85 분석 돌려줄래? Picard 멀티 메트릭스랑 deepTools fingerprint 플롯은 건너뛰고, MACS2에서 million reads당 시그널로 정규화된 bedGraph 파일도 같이 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-k23",
+  "language": "en",
+  "params": [
+   {
+    "name": "salmon_quant_libtype",
+    "type": "string",
+    "enum": [
+     "A",
+     "IS",
+     "ISF",
+     "ISR",
+     "IU",
+     "MS",
+     "MSF",
+     "MSR",
+     "MU",
+     "OS",
+     "OSF",
+     "OSR",
+     "OU",
+     "SF",
+     "SR",
+     "U"
+    ],
+    "default": null,
+    "desc": "Override Salmon library type inferred based on strandedness defined in meta object.",
+    "value": "IU"
+   },
+   {
+    "name": "fail_on_low_mapped_reads",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Fail the run for samples with a mapping rate below --min_mapped_reads, instead of only skipping them.",
+    "value": true
+   },
+   {
+    "name": "skip_deseq2_qc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip DESeq2 PCA and heatmap plotting.",
+    "value": true
+   }
+  ],
+  "request": "For human bulk RNA-seq dataset rna-k23, please run quantification with Salmon forced to treat the reads as unstranded, inward-facing paired-end (ignore whatever strandedness is in the sample metadata), make the whole run fail if any sample falls below the minimum mapping rate instead of just skipping it, and skip the DESeq2 PCA and heatmap QC plots."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "scrnaseq",
+  "organism": "mouse",
+  "dataset_id": "sc-v19",
+  "language": "ko",
+  "params": [
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   },
+   {
+    "name": "skip_cellbender",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cellbender empty drops filter subworkflow",
+    "value": true
+   },
+   {
+    "name": "star_feature",
+    "type": "string",
+    "enum": [
+     "Gene",
+     "GeneFull",
+     "Gene Velocyto"
+    ],
+    "default": "Gene",
+    "desc": "Quantification type of different transcriptomic feature. Use `GeneFull` on pre-mRNA count for single-nucleus RNA-seq reads. Use `Gene Velocyto` to generate RNA velocity matrix.",
+    "value": "GeneFull"
+   }
+  ],
+  "request": "마우스 single-cell RNA-seq 데이터(sc-v19) 돌리려는데, 전체 도움말을 자세하게 먼저 보여주고, cellbender로 empty droplet 거르는 단계는 건너뛰고, STAR 정량은 pre-mRNA까지 잡히게 전체 유전자 영역(GeneFull) 기준으로 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "dna-v57",
+  "language": "ko",
+  "params": [
+   {
+    "name": "only_paired_variant_calling",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If true, skips germline variant calling for matched normal to tumor sample. Normal samples without matched tumor will still be processed through germline variant calling tools.",
+    "value": true
+   },
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   },
+   {
+    "name": "umi_in_read_header",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Move UMIs from fastq read headers to a tag prior to deduplication.",
+    "value": true
+   }
+  ],
+  "request": "마우스 WGS 생식세포 변이 콜링 돌리려고 하는데 데이터셋은 dna-v57이야. 종양-정상 짝이 있는 샘플은 정상 쪽 germline calling은 건너뛰고 짝 없는 정상 샘플만 germline calling 하게 해줘. 그리고 UMI가 fastq 리드 헤더에 들어 있어서 중복 제거 전에 태그로 옮겨서 처리해줬으면 좋겠고, 전체 옵션 설명이 나오는 상세 도움말도 같이 보여줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "tx-z62",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "cluster"
+   },
+   {
+    "name": "skip_quantification_merge",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip cross-sample count merging. Runs tximport per-sample instead of merged, producing individual gene/transcript-level TSVs per sample. Skips SummarizedExperiment and RSEM merge counts. Useful for very large cohorts.",
+    "value": true
+   },
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save the intermediate BAM files from the alignment step.",
+    "value": true
+   }
+  ],
+  "request": "tx-z62 사람 bulk RNA-seq 데이터 분석 돌려줄래? UMI는 umitools로 처리하는데 비슷한 UMI들은 cluster 방식으로 묶어서 그룹핑해줘. 그리고 샘플별 count 합치는 단계는 건너뛰고 샘플마다 따로 결과 TSV 나오게 해줘. alignment 중간 BAM 파일들도 지우지 말고 다 저장해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-q17",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_plot_fingerprint",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip deepTools plotFingerprint.",
+    "value": true
+   },
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   },
+   {
+    "name": "save_reference",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If generated by the pipeline save the aligner index (e.g. BWA) in the results directory.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 chrom-q17 분석 돌려줄래? deepTools plotFingerprint는 건너뛰고, 정렬 안 된 리드도 결과 폴더에 같이 저장해줘. 그리고 파이프라인에서 만든 aligner 인덱스(BWA 같은 거)도 결과 디렉토리에 남겨줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "wgs-q62",
+  "language": "en",
+  "params": [
+   {
+    "name": "vep_condel",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable the use of the VEP Condel plugin.",
+    "value": true
+   },
+   {
+    "name": "joint_germline",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Turn on the joint germline variant calling for GATK haplotypecaller",
+    "value": true
+   }
+  ],
+  "request": "I'm running whole-genome germline variant calling on our mouse samples, dataset wgs-q62. Please call variants jointly across all the samples with GATK HaplotypeCaller, and also annotate the results with VEP using the Condel plugin so I get the deleteriousness predictions."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-v54",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_merged_fastq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save FastQ files after merging re-sequenced libraries in the results directory.",
+    "value": true
+   },
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on human samples for dataset rna-v54, and some libraries were re-sequenced. Could you set up the pipeline so the merged FastQ files from those re-sequenced libraries are kept in the results directory, and also make the help message show the hidden parameters when I ask for help?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-q20",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   },
+   {
+    "name": "skip_consensus_peaks",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip consensus peak generation, annotation and counting.",
+    "value": true
+   },
+   {
+    "name": "skip_plot_fingerprint",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip deepTools plotFingerprint.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터 atac-q20 분석 돌려줘. FastQC는 건너뛰고, consensus peak 만들고 annotation이랑 카운팅하는 단계도 스킵해줘. deepTools plotFingerprint도 생략하고 나머지만 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-p44",
+  "language": "ko",
+  "params": [
+   {
+    "name": "bam_csi_index",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Create a CSI index for BAM files instead of the traditional BAI index. This will be required for genomes with larger chromosome sizes.",
+    "value": true
+   },
+   {
+    "name": "skip_alignment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip all of the alignment-based processes within the pipeline.",
+    "value": true
+   }
+  ],
+  "request": "bulk-p44 사람 bulk RNA-seq 데이터 돌려주실 수 있나요? 이번엔 정렬 관련 단계는 전부 건너뛰고 싶어요. 그리고 혹시 BAM 인덱스 만들 때는 큰 염색체도 지원되도록 BAI 말고 CSI 인덱스로 만들어 주세요."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-v68",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_kraken_unassigned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save reads that were not given assignment from Kraken2.",
+    "value": true
+   },
+   {
+    "name": "save_umi_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ and BAM files produced by UMI-tools are also saved in the results directory.",
+    "value": true
+   },
+   {
+    "name": "use_parabricks_star",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Optionally accelerate STAR and MarkDuplicates with Parabricks",
+    "value": true
+   }
+  ],
+  "request": "bulk-v68 마우스 bulk RNA-seq 데이터 돌릴 건데, Kraken2에서 분류 안 된 리드도 따로 저장해주고, UMI-tools에서 나오는 중간 FastQ랑 BAM 파일들도 결과 폴더에 남겨줘. 그리고 STAR랑 MarkDuplicates는 Parabricks로 가속해서 돌려줬으면 좋겠어."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-z20",
+  "language": "en",
+  "params": [
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "unique"
+   },
+   {
+    "name": "skip_linting",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip linting checks during FASTQ preprocessing and filtering.",
+    "value": true
+   }
+  ],
+  "request": "For my mouse bulk RNA-seq dataset bulk-z20, please run the pipeline so that UMI deduplication only groups reads with exactly identical UMIs at the same mapping position, with no merging of similar UMIs, and skip the linting checks during FASTQ preprocessing and filtering."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-k14",
+  "language": "en",
+  "params": [
+   {
+    "name": "star_ignore_sjdbgtf",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "When using pre-built STAR indices do not re-extract and use splice junctions from the GTF file.",
+    "value": true
+   },
+   {
+    "name": "umitools_grouping_method",
+    "type": "string",
+    "enum": [
+     "unique",
+     "percentile",
+     "cluster",
+     "adjacency",
+     "directional"
+    ],
+    "default": "directional",
+    "desc": "Method to use to determine read groups by subsuming those with similar UMIs. All methods start by identifying the reads with the same mapping position, but treat similar yet nonidentical UMIs differently.",
+    "value": "percentile"
+   }
+  ],
+  "request": "I'm running bulk RNA-seq on mouse samples, dataset bulk-k14. Since I'm using a pre-built STAR index, please don't re-extract the splice junctions from the GTF file, and for UMI deduplication, group reads with similar UMIs using the percentile method."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-p11",
+  "language": "en",
+  "params": [
+   {
+    "name": "mastermind_url",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Mastermind plugin url parameter.",
+    "value": true
+   },
+   {
+    "name": "download_cache",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Download annotation cache.",
+    "value": true
+   }
+  ],
+  "request": "I'm running germline variant calling on human whole-genome sequencing data for dataset dna-p11. Could you set up the run so it also downloads the annotation cache and includes the Mastermind plugin URL in the annotated output?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-p75",
+  "language": "ko",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   },
+   {
+    "name": "skip_gtf_transcript_filter",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip the 'transcript_id' checking component of the GTF filtering script used in the pipeline. Ensure the GTF file is valid.",
+    "value": true
+   },
+   {
+    "name": "skip_deseq2_qc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip DESeq2 PCA and heatmap plotting.",
+    "value": true
+   }
+  ],
+  "request": "사람 bulk RNA-seq 데이터(rna-p75) 파이프라인 돌리려는데, 도움말 볼 때 숨겨진 옵션들도 같이 보이게 해주고, GTF 필터링할 때 transcript_id 체크는 건너뛰어줘. GTF는 이미 확인해서 괜찮아. 그리고 DESeq2 PCA랑 히트맵 그리는 QC 단계도 스킵해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "bulk-q93",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_rseqc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip RSeQC. Has no effect under `--use_rustqc` (experimental).",
+    "value": true
+   },
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   },
+   {
+    "name": "use_gpu_ribodetector",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable GPU acceleration for ribodetector.",
+    "value": true
+   }
+  ],
+  "request": "For human bulk RNA-seq dataset bulk-q93, please run the pipeline without the RSeQC step, make sure only primary alignments are kept before UMI-tools deduplication, and use GPU acceleration for the ribosomal RNA detection with ribodetector."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "human",
+  "dataset_id": "rna-z49",
+  "language": "ko",
+  "params": [
+   {
+    "name": "bam_csi_index",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Create a CSI index for BAM files instead of the traditional BAI index. This will be required for genomes with larger chromosome sizes.",
+    "value": true
+   },
+   {
+    "name": "skip_deseq2_qc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip DESeq2 PCA and heatmap plotting.",
+    "value": true
+   },
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save the intermediate BAM files from the alignment step.",
+    "value": true
+   }
+  ],
+  "request": "rna-z49 사람 bulk RNA-seq 데이터 돌릴 건데, BAM 인덱스는 BAI 말고 CSI로 만들어주고, 정렬 단계에서 나오는 중간 BAM 파일들도 지우지 말고 저장해줘. 그리고 DESeq2 PCA랑 히트맵 같은 QC 플롯은 건너뛰어줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "bulk-z48",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_umi_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If this option is specified, intermediate FastQ and BAM files produced by UMI-tools are also saved in the results directory.",
+    "value": true
+   },
+   {
+    "name": "umitools_dedup_primary_only",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Filter to primary alignments before UMI-tools dedup.",
+    "value": true
+   },
+   {
+    "name": "skip_pseudo_alignment",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip all of the pseudoalignment-based processes within the pipeline.",
+    "value": true
+   }
+  ],
+  "request": "For my mouse bulk RNA-seq dataset bulk-z48, please keep the intermediate FastQ and BAM files that UMI-tools generates in the results folder, restrict to primary alignments before running UMI-tools deduplication, and skip all the pseudoalignment steps in the pipeline."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-v38",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_macs_pileup",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Instruct MACS2 to create bedGraph files normalised to signal per million reads.",
+    "value": true
+   },
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   }
+  ],
+  "request": "For our human ATAC-seq dataset atac-v38, please run the analysis so MACS2 also writes out bedGraph pileup tracks normalised to signal per million reads, and skip the Picard multiple metrics step to save time."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-k95",
+  "language": "en",
+  "params": [
+   {
+    "name": "show_hidden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display hidden parameters in the help message (only works when --help or --help_full are provided).",
+    "value": true
+   },
+   {
+    "name": "kb_workflow",
+    "type": "string",
+    "enum": [
+     "standard",
+     "lamanno",
+     "nac"
+    ],
+    "default": "standard",
+    "desc": "Type of workflow. Use `nac` for an index type that can quantify nascent and mature RNA. Use `lamanno` for RNA velocity based on La Manno et al. 2018 logic. (default: standard)",
+    "value": "nac"
+   }
+  ],
+  "request": "I'm analyzing human single-cell RNA-seq data for dataset sc-k95 and want to quantify both nascent and mature RNA with the kb-python workflow instead of the standard one. Can you set that up, and also show the hidden options in the help message so I can see every available setting?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "dna-k93",
+  "language": "ko",
+  "params": [
+   {
+    "name": "mastermind_var_iden",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Mastermind plugin var_iden parameter.",
+    "value": true
+   },
+   {
+    "name": "ascat_genome",
+    "type": "string",
+    "enum": [
+     "hg19",
+     "hg38"
+    ],
+    "default": null,
+    "desc": "ASCAT genome.",
+    "value": "hg38"
+   },
+   {
+    "name": "vep_condel",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable the use of the VEP Condel plugin.",
+    "value": true
+   }
+  ],
+  "request": "dna-k93 사람 whole-genome 데이터로 germline variant calling 돌리려고 하는데요, 레퍼런스는 hg38 기준으로 ASCAT도 맞춰주시고, VEP 주석 달 때 Condel 플러그인 켜주세요. 그리고 Mastermind 플러그인에서 variant 식별자(var_iden) 옵션도 켜서 같이 돌려주실 수 있을까요?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-k61",
+  "language": "en",
+  "params": [
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   },
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save the intermediate BAM files from the alignment step.",
+    "value": true
+   }
+  ],
+  "request": "For my human ATAC-seq dataset chrom-k61, please run the pipeline so that any reads that fail to align are saved to the results directory where possible, and also keep the intermediate BAM files from the alignment step."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "rna-p63",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_rseqc",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip RSeQC. Has no effect under `--use_rustqc` (experimental).",
+    "value": true
+   },
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "마우스 bulk RNA-seq 데이터(rna-p63) 분석 돌려줄 수 있어? 이번엔 FastQC랑 RSeQC는 둘 다 건너뛰고 나머지 파이프라인만 진행해줘."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "atac-p82",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   },
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   },
+   {
+    "name": "skip_fastqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip FastQC.",
+    "value": true
+   }
+  ],
+  "request": "atac-p82 인간 ATAC-seq 데이터 분석 돌리려고 하는데, FastQC랑 Picard CollectMultipleMetrics는 건너뛰고, 가능하면 align 안 된 리드들은 결과 폴더에 따로 저장되게 설정해줄 수 있어?"
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "sc-v19",
+  "language": "en",
+  "params": [
+   {
+    "name": "skip_cellrangermulti_vdjref",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip mkvdjref if not using VDJ data with cellranger/multi",
+    "value": true
+   },
+   {
+    "name": "help_full",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Display the full detailed help message.",
+    "value": true
+   },
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "I'm running human single-cell RNA-seq for dataset sc-v19 and don't have any VDJ data with cellranger multi, so please skip building the VDJ reference, leave out the MultiQC report, and also show me the full detailed help message."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "scrnaseq",
+  "organism": "human",
+  "dataset_id": "cell-z23",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_align_intermeds",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Specify this parameter to save the intermediate alignment files (STAR, CellRanger) to the results.",
+    "value": true
+   },
+   {
+    "name": "skip_multiqc",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip MultiQC Report",
+    "value": true
+   }
+  ],
+  "request": "사람 단일세포 RNA-seq 데이터 cell-z23 분석 돌려주세요. STAR나 CellRanger 정렬 중간 파일은 결과 폴더에 같이 저장해 주시고, MultiQC 리포트는 따로 필요 없으니까 건너뛰어 주세요."
+ },
+ {
+  "split": "train",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "human",
+  "dataset_id": "wgs-p16",
+  "language": "ko",
+  "params": [
+   {
+    "name": "vep_spliceai",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Enable the use of the VEP SpliceAI plugin.",
+    "value": true
+   },
+   {
+    "name": "mosdepth_fast_mode",
+    "type": "boolean",
+    "enum": null,
+    "default": true,
+    "desc": "Enable Mosdepth fast mode for whole-genome coverage calculations.",
+    "value": false
+   },
+   {
+    "name": "vep_cache_preflight_check",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Force preflight check for local VEP cache download",
+    "value": true
+   }
+  ],
+  "request": "wgs-p16 사람 whole-genome germline variant calling 돌려줄 수 있어? VEP 주석 달 때 SpliceAI 플러그인도 같이 쓰고, mosdepth는 fast 모드 끄고 정확하게 커버리지 계산해줘. 그리고 시작 전에 로컬 VEP 캐시 다운로드 상태 먼저 꼭 점검하고 진행해줘."
+ },
+ {
+  "split": "valid",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "acc-v83",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_consensus_peaks",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip consensus peak generation, annotation and counting.",
+    "value": true
+   },
+   {
+    "name": "skip_ataqv",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip Ataqv.",
+    "value": true
+   },
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   }
+  ],
+  "request": "사람 ATAC-seq 데이터(acc-v83) 분석 돌려줘. 이번엔 consensus peak 만드는 거랑 그 peak 주석 달기, 카운팅은 전부 건너뛰고, Ataqv랑 Picard CollectMultipleMetrics도 안 돌려도 돼. 나머지만 진행해줘!"
+ },
+ {
+  "split": "valid",
+  "category": "multi",
+  "pipeline": "rnaseq",
+  "organism": "mouse",
+  "dataset_id": "tx-p45",
+  "language": "ko",
+  "params": [
+   {
+    "name": "save_reference",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If generated by the pipeline save the STAR index in the results directory.",
+    "value": true
+   },
+   {
+    "name": "save_kraken_assignments",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Save read-by-read assignments from Kraken2.",
+    "value": true
+   }
+  ],
+  "request": "tx-p45 마우스 bulk RNA-seq 데이터 분석 돌려줄래? 파이프라인에서 STAR 인덱스를 새로 만들게 되면 결과 폴더에 같이 저장해 주고, Kraken2로 오염 확인할 때 리드별로 어떤 분류로 배정됐는지도 파일로 남겨줘."
+ },
+ {
+  "split": "valid",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-z86",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_consensus_peaks",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip consensus peak generation, annotation and counting.",
+    "value": true
+   },
+   {
+    "name": "skip_ataqv",
+    "type": "boolean",
+    "enum": null,
+    "default": false,
+    "desc": "Skip Ataqv.",
+    "value": true
+   },
+   {
+    "name": "save_unaligned",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Where possible, save unaligned reads from either STAR, HISAT2 or Salmon to the results directory.",
+    "value": true
+   }
+  ],
+  "request": "chrom-z86 인간 ATAC-seq 데이터 분석 돌려주세요. consensus peak 만드는 거랑 annotation, counting은 건너뛰고, Ataqv도 빼주세요. 그리고 정렬 안 된 리드들은 가능하면 결과 폴더에 따로 저장해 주세요."
+ },
+ {
+  "split": "valid",
+  "category": "multi",
+  "pipeline": "sarek",
+  "organism": "mouse",
+  "dataset_id": "germ-z11",
+  "language": "ko",
+  "params": [
+   {
+    "name": "umi_in_read_header",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Move UMIs from fastq read headers to a tag prior to deduplication.",
+    "value": true
+   },
+   {
+    "name": "no_intervals",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Disable usage of intervals.",
+    "value": true
+   },
+   {
+    "name": "trim_fastq",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Run FastP for read trimming",
+    "value": true
+   }
+  ],
+  "request": "germ-z11 마우스 WGS 데이터로 germline variant calling 돌리려는데, FASTQ 리드 헤더에 들어있는 UMI는 중복 제거 전에 태그로 옮겨주고, 인터벌은 아예 쓰지 말고 전체 게놈 기준으로 진행해줘. 그리고 FastP로 리드 트리밍도 먼저 해줬으면 좋겠어."
+ },
+ {
+  "split": "valid",
+  "category": "multi",
+  "pipeline": "atacseq",
+  "organism": "human",
+  "dataset_id": "chrom-p47",
+  "language": "ko",
+  "params": [
+   {
+    "name": "skip_picard_metrics",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Skip Picard CollectMultipleMetrics.",
+    "value": true
+   },
+   {
+    "name": "save_reference",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "If generated by the pipeline save the aligner index (e.g. BWA) in the results directory.",
+    "value": true
+   },
+   {
+    "name": "save_macs_pileup",
+    "type": "boolean",
+    "enum": null,
+    "default": null,
+    "desc": "Instruct MACS2 to create bedGraph files normalised to signal per million reads.",
+    "value": true
+   }
+  ],
+  "request": "chrom-p47 사람 ATAC-seq 데이터 분석 돌려줄래? Picard 메트릭 계산은 건너뛰고, 파이프라인에서 만든 BWA 인덱스는 결과 폴더에 저장해줘. 그리고 MACS2가 백만 리드당 시그널로 정규화된 bedGraph 파일도 만들어 주면 좋겠어."
+ }
+]
