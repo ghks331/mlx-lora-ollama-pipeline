@@ -1,0 +1,20 @@
+{
+  "method": "qlora",
+  "model_id": "Qwen/Qwen3-0.6B",
+  "data_dir": "data/mlx_v3_compact",
+  "output_dir": "outputs/hf/qlora",
+  "seed": 42,
+  "rank": 8,
+  "alpha": 8,
+  "dropout": 0.05,
+  "target_modules": "all-linear",
+  "epochs": 2.0,
+  "learning_rate": 0.00005,
+  "train_batch_size": 2,
+  "eval_batch_size": 2,
+  "gradient_accumulation_steps": 8,
+  "max_length": 2048,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "pissa_residual_dir": null
+}
