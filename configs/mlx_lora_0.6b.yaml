@@ -1,0 +1,32 @@
+# 0.6B bf16 LoRA trained under the same conditions as configs/mlx_lora_4b.yaml,
+# so it can be compared against the 4B adapter applied to quantized 4B bases.
+# Only the base model, adapter path, and nothing else differ from the 4B config.
+model: "Qwen/Qwen3-0.6B"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "data/mlx_v3_compact"
+seed: 42
+num_layers: 16
+batch_size: 1
+iters: 240
+val_batches: -1
+learning_rate: 5.0e-5
+steps_per_report: 5
+steps_per_eval: 40
+grad_accumulation_steps: 1
+adapter_path: "adapters/mlx_qwen3_0.6b"
+save_every: 40
+test: false
+test_batches: -1
+max_seq_length: 1024
+grad_checkpoint: true
+mask_prompt: true
+
+lora_parameters:
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.v_proj"
+  rank: 8
+  scale: 8.0
+  dropout: 0.05

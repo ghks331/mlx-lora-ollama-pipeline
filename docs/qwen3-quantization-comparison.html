@@ -1,0 +1,363 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Qwen3 양자화 비교 실험</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: single reading column (~720px) with wider figure/table blocks; lab-report rhythm. */
+:root {
+  --bg: #F6F7F9;
+  --surface: #FFFFFF;
+  --fg: #15171C;
+  --muted: #5A6170;
+  --line: #DCE0E7;
+  --accent: #2C57CC;   /* QLoRA: trained on its own quantized base */
+  --warn: #B86E0B;     /* bf16 LoRA transplanted onto quantized base */
+  --base: #8C94A3;     /* no adapter */
+  --small: #1D8558;    /* 0.6B reference */
+  --accent-soft: #E7EDFB;
+  --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101217; --surface: #171A21; --fg: #E6E8ED; --muted: #9AA2B2; --line: #2A2F3A;
+    --accent: #84A5FF; --warn: #E6A444; --base: #6E7787; --small: #4FC290; --accent-soft: #1C2440;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101217; --surface: #171A21; --fg: #E6E8ED; --muted: #9AA2B2; --line: #2A2F3A;
+  --accent: #84A5FF; --warn: #E6A444; --base: #6E7787; --small: #4FC290; --accent-soft: #1C2440;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 48px 72px;
+}
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+.prose { max-width: 680px; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.3; margin: 0; }
+h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 24px; font-weight: 700; }
+h3 { font-size: 18px; font-weight: 600; }
+p { margin: 0; }
+section { display: flex; flex-direction: column; gap: 18px; }
+.eyebrow {
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.lede { font-size: 18px; color: var(--muted); max-width: 680px; }
+code, .mono { font-family: var(--font-mono); font-size: 0.9em; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; font-family: var(--font-mono); }
+
+header { display: flex; flex-direction: column; gap: 16px; }
+.answer {
+  border-left: 3px solid var(--accent); padding: 4px 0 4px 18px;
+  font-size: 18px; font-weight: 500; max-width: 680px;
+}
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.stat .k { font-size: 13px; color: var(--muted); }
+.stat .v { font-family: var(--font-mono); font-size: 26px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.stat .d { font-size: 13px; color: var(--muted); }
+
+.setup { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 10px 20px; margin: 0; }
+.setup dt { color: var(--muted); font-size: 14px; padding-top: 2px; }
+.setup dd { margin: 0; min-width: 0; }
+
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+figcaption { font-size: 14px; color: var(--muted); }
+figure .ttl { font-weight: 600; font-size: 15px; }
+svg { display: block; width: 100%; height: auto; }
+svg text { font-family: var(--font-body); fill: var(--muted); font-size: 12px; }
+svg .val { font-family: var(--font-mono); fill: var(--fg); font-size: 12px; }
+svg .lbl { fill: var(--fg); font-size: 12.5px; font-weight: 500; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 560px; }
+th, td { padding: 9px 12px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-weight: 600; font-size: 12.5px; color: var(--muted); background: var(--bg); }
+tbody tr:last-child td { border-bottom: 0; }
+td.n { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+tr.hl td { background: var(--accent-soft); }
+tr.ref td { color: var(--muted); }
+.tag { display: inline-block; font-size: 11.5px; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; margin-left: 6px; vertical-align: 1px; }
+.tag.q { color: var(--accent); } .tag.w { color: var(--warn); } .tag.b { color: var(--base); }
+
+.exp-head { display: flex; flex-direction: column; gap: 6px; }
+.note { font-size: 14px; color: var(--muted); }
+
+.math {
+  font-family: var(--font-mono); font-size: 14px; line-height: 1.8;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  padding: 14px 18px; overflow-x: auto; white-space: pre;
+}
+ul.clean { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+pre.cmd { margin: 0; font-family: var(--font-mono); font-size: 13.5px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; overflow-x: auto; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 18px; }
+
+@media (max-width: 640px) {
+  body { padding-block: 32px 56px; }
+  main { gap: 44px; }
+  .stats { grid-template-columns: minmax(0, 1fr); }
+  .setup { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .setup dd { margin-bottom: 10px; }
+  figure { padding: 14px; }
+}
+</style>
+
+<main>
+  <header>
+    <div class="eyebrow">MLX · Apple M3 Pro 18GB · Qwen3</div>
+    <h1>같은 메모리라면, 큰 모델을 양자화할까 작은 모델을 그대로 쓸까</h1>
+    <p class="lede">생명과학 분석 요청 문장에서 정해진 JSON(IntentSpec)을 뽑아내는 작업으로, 메모리 사용량이 비슷한 Qwen3-4B 양자화 모델과 Qwen3-0.6B 원본 모델을 세 가지 조건에서 비교했습니다.</p>
+    <p class="answer">LoRA를 양자화된 모델 위에서 직접 학습(QLoRA)하면 4B-3bit가 메모리 1.77GB로 8GB짜리 bf16 원본과 같은 정확도를 냈습니다. 같은 3bit 모델에 bf16에서 학습한 LoRA를 그대로 붙였을 때는 정확도가 0이었습니다.</p>
+    <div class="stats">
+      <div class="stat"><span class="k">4B 3bit + QLoRA</span><span class="v">17/32</span><span class="d">exact, 가중치 1.77GB</span></div>
+      <div class="stat"><span class="k">4B bf16 + LoRA (기준)</span><span class="v">17/32</span><span class="d">exact, 가중치 8.05GB</span></div>
+      <div class="stat"><span class="k">0.6B bf16 + LoRA</span><span class="v">16/32</span><span class="d">exact, 가중치 1.19GB, 57 tok/s</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>실험 설정</h2>
+    <dl class="setup">
+      <dt>작업</dt>
+      <dd>분석 요청 문장을 6개 필드(<code>analysis_type</code>, <code>dataset_ids</code>, <code>organism</code>, <code>design</code>, <code>unresolved</code>, <code>confidence</code>)의 JSON으로 변환</dd>
+      <dt>데이터</dt>
+      <dd>학습 120건, 검증 32건, 테스트 32건. 논문과 nf-core·ENCODE 공식 문서를 바탕으로 직접 구성한 실습 데이터</dd>
+      <dt>비교 모델</dt>
+      <dd>Qwen3-0.6B bf16, Qwen3-4B를 2·3·4bit로 직접 양자화한 모델(affine, group size 64), Qwen3-4B bf16(기준)</dd>
+      <dt>LoRA 설정</dt>
+      <dd>모든 모델 동일: rank 8, scale 8, <code>q_proj</code>·<code>v_proj</code>, 마지막 16개 층, learning rate 5e-5, 240 iters, batch 1</dd>
+      <dt>평가</dt>
+      <dd>temperature 0, thinking off, 같은 시스템 프롬프트. exact는 6개 필드가 모두 정답과 같은 비율, schema valid는 필드 구성과 타입이 맞는 비율</dd>
+      <dt>측정</dt>
+      <dd>정확도와 함께 가중치 메모리, Metal peak 메모리, 초당 생성 토큰 수</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>결과 한눈에 보기</h2>
+    <figure>
+      <div class="ttl">조건별 exact 정확도 (32건 중 맞춘 수)</div>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--base)"></i>기본 모델 (LoRA 없음)</span>
+        <span><i class="sw" style="background:var(--warn)"></i>bf16에서 학습한 LoRA를 그대로 붙임</span>
+        <span><i class="sw" style="background:var(--accent)"></i>자기 base에서 학습 (QLoRA / LoRA)</span>
+      </div>
+      <svg id="bars" viewBox="0 0 800 300" role="img" aria-label="모델별, 조건별 exact 정확도 막대 차트"></svg>
+      <figcaption>4B 3bit는 기본 모델 0 → bf16 LoRA 이식 0 → QLoRA 17로, 학습 방식에 따라 결과가 가장 크게 달라졌습니다. 기본 모델은 다섯 개 모두 <code>unresolved</code> 필드를 출력하지 않아 exact가 0입니다. 4B 2bit는 기본 모델 단계에서 JSON을 하나도 만들지 못해 이후 비교에서 뺐습니다.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="ttl">메모리 대비 정확도 (최종 조건: 각자 자기 base에서 학습한 어댑터)</div>
+      <svg id="scatter" viewBox="0 0 800 320" role="img" aria-label="가중치 메모리와 exact 정확도 산점도"></svg>
+      <figcaption>가로축은 로그 스케일입니다. 1~2GB 구간에서 세 모델이 비슷한 정확도를 내고, 8GB 원본과의 차이도 1건 이내입니다.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="exp-head">
+      <div class="eyebrow">실험 1</div>
+      <h2>기본 모델끼리 비교</h2>
+    </div>
+    <p class="prose">LoRA 없이 같은 프롬프트로 평가했습니다. 모든 모델이 <code>unresolved</code>를 빼먹어 exact는 0이므로, 앞의 네 필드(<code>analysis_type</code>, <code>dataset_ids</code>, <code>organism</code>, <code>design</code>)를 모두 맞힌 수로 비교했습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>모델</th><th>가중치 GB</th><th>peak GB</th><th>JSON 출력</th><th>핵심 4필드</th><th>tok/s</th></tr></thead>
+        <tbody>
+          <tr><td>Qwen3-0.6B bf16</td><td class="n">1.19</td><td class="n">1.79</td><td class="n">32/32</td><td class="n">5/32</td><td class="n">65.8</td></tr>
+          <tr><td>Qwen3-4B 2bit</td><td class="n">1.26</td><td class="n">2.10</td><td class="n">0/32</td><td class="n">0/32</td><td class="n">26.9</td></tr>
+          <tr class="hl"><td>Qwen3-4B 3bit</td><td class="n">1.76</td><td class="n">2.59</td><td class="n">32/32</td><td class="n">14/32</td><td class="n">27.2</td></tr>
+          <tr><td>Qwen3-4B 4bit</td><td class="n">2.26</td><td class="n">3.08</td><td class="n">32/32</td><td class="n">12/32</td><td class="n">22.7</td></tr>
+          <tr class="ref"><td>Qwen3-4B bf16 (기준)</td><td class="n">8.04</td><td class="n">8.53</td><td class="n">32/32</td><td class="n">15/32</td><td class="n">11.6</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">학습하지 않은 상태에서는 4B 3·4bit가 0.6B보다 크게 앞섰고, bf16 원본과도 거의 같았습니다. 2bit(실제 가중치당 평균 2.5bit)는 모델이 무너졌습니다.</p>
+  </section>
+
+  <section>
+    <div class="exp-head">
+      <div class="eyebrow">실험 2</div>
+      <h2>bf16에서 학습한 LoRA를 양자화 모델에 그대로 붙임</h2>
+    </div>
+    <p class="prose">4B bf16에서 학습한 어댑터 하나를 3bit·4bit 모델에 재사용했습니다. 0.6B는 같은 설정으로 0.6B 위에서 따로 학습했습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>모델 + 어댑터</th><th>가중치 GB</th><th>exact</th><th>schema valid</th><th>핵심 4필드</th><th>tok/s</th></tr></thead>
+        <tbody>
+          <tr><td>0.6B bf16 + 0.6B LoRA</td><td class="n">1.19</td><td class="n">16/32</td><td class="n">100%</td><td class="n">24/32</td><td class="n">57.3</td></tr>
+          <tr><td>4B 3bit + 4B bf16 LoRA<span class="tag w">이식</span></td><td class="n">1.77</td><td class="n">0/32</td><td class="n">3%</td><td class="n">21/32</td><td class="n">26.4</td></tr>
+          <tr><td>4B 4bit + 4B bf16 LoRA<span class="tag w">이식</span></td><td class="n">2.27</td><td class="n">10/32</td><td class="n">88%</td><td class="n">15/32</td><td class="n">21.1</td></tr>
+          <tr class="ref"><td>4B bf16 + 4B LoRA (기준)</td><td class="n">8.05</td><td class="n">17/32</td><td class="n">94%</td><td class="n">27/32</td><td class="n">10.8</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">3bit에 이식한 경우 32건 중 26건에서 <code>unresolved</code>를 빠뜨렸고, 6건에서 <code>design.params</code>처럼 스키마에 없는 키를 만들었습니다. 기준 모델은 기존 평가와 같은 17건을 정확히 같은 케이스에서 맞혀, 평가 파이프라인이 일관됨을 확인했습니다.</p>
+  </section>
+
+  <section>
+    <div class="exp-head">
+      <div class="eyebrow">실험 3</div>
+      <h2>양자화된 모델 위에서 직접 학습 (QLoRA)</h2>
+    </div>
+    <p class="prose">3bit·4bit 모델을 base로 두고 같은 데이터, 같은 하이퍼파라미터로 LoRA를 새로 학습했습니다. 이제 모든 어댑터가 자기가 쓰일 가중치 위에서 학습된 공정한 조건입니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>모델 + 어댑터</th><th>가중치 GB</th><th>peak GB</th><th>exact</th><th>schema valid</th><th>핵심 4필드</th><th>tok/s</th></tr></thead>
+        <tbody>
+          <tr><td>0.6B bf16 + LoRA</td><td class="n">1.19</td><td class="n">2.00</td><td class="n">16/32</td><td class="n">100%</td><td class="n">24/32</td><td class="n">57.2</td></tr>
+          <tr class="hl"><td>4B 3bit + QLoRA<span class="tag q">QLoRA</span></td><td class="n">1.77</td><td class="n">2.97</td><td class="n">17/32</td><td class="n">100%</td><td class="n">27/32</td><td class="n">22.2</td></tr>
+          <tr><td>4B 4bit + QLoRA<span class="tag q">QLoRA</span></td><td class="n">2.27</td><td class="n">3.48</td><td class="n">14/32</td><td class="n">97%</td><td class="n">25/32</td><td class="n">20.9</td></tr>
+          <tr class="ref"><td>4B bf16 + LoRA (기준)</td><td class="n">8.05</td><td class="n">8.64</td><td class="n">17/32</td><td class="n">94%</td><td class="n">27/32</td><td class="n">10.7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>학습 비용</th><th>학습 peak 메모리</th><th>최종 val loss</th><th>학습 시간 (240 iters)</th></tr></thead>
+        <tbody>
+          <tr><td>0.6B bf16 LoRA</td><td class="n">2.56 GB</td><td class="n">0.026</td><td class="n">약 2분</td></tr>
+          <tr><td>4B 3bit QLoRA</td><td class="n">3.33 GB</td><td class="n">0.020</td><td class="n">약 11분</td></tr>
+          <tr><td>4B 4bit QLoRA</td><td class="n">3.76 GB</td><td class="n">0.011</td><td class="n">약 11분</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>왜 이식한 LoRA는 실패했나</h2>
+    <p class="prose">LoRA는 원본 가중치에 더하는 아주 작은 보정값입니다. 양자화는 그 원본 가중치를 가까운 값으로 반올림합니다. bf16 가중치를 기준으로 맞춘 보정값을 반올림된 가중치에 붙이면, 보정값보다 반올림 오차가 더 커서 학습한 효과가 묻혀 버립니다. 아래는 이해를 돕기 위한 예시 숫자입니다.</p>
+    <div class="math">원본 가중치            W  = 0.4137
+LoRA 보정값           ΔW = +0.0050      학습 때 본 값 0.4187
+3bit 양자화           Ŵ  = 0.4000       반올림 오차 −0.0137
+
+bf16 LoRA 이식        Ŵ + ΔW  = 0.4050  기대값과 다름
+QLoRA                 Ŵ + ΔW′ = 0.4187  ΔW′가 오차까지 함께 학습</div>
+    <p class="prose">기본 모델의 일반 능력은 반올림에 강했지만(실험 1), LoRA가 가르친 "<code>unresolved</code>를 항상 출력한다" 같은 좁은 규칙은 전체 파라미터의 0.03%를 미세하게 움직여 만든 것이라 쉽게 깨졌습니다. 반올림 칸이 더 넓은 3bit가 4bit보다 크게 무너진 것도 같은 이유입니다.</p>
+  </section>
+
+  <section>
+    <h2>결론</h2>
+    <ul class="clean prose">
+      <li><strong>같은 메모리 예산이면 큰 모델을 양자화하고 QLoRA로 학습하는 쪽이 작은 원본 모델과 같거나 조금 낫습니다.</strong> 4B 3bit + QLoRA는 17/32, 0.6B + LoRA는 16/32였고, 핵심 4필드는 27 대 24였습니다.</li>
+      <li><strong>LoRA는 실제로 배포할 가중치 위에서 학습해야 합니다.</strong> 같은 3bit 모델이 학습 방식만 바꿔 0/32에서 17/32가 됐습니다.</li>
+      <li><strong>3bit 양자화와 QLoRA를 함께 쓰면 메모리를 4.5배 줄이고도 bf16 원본과 같은 exact를 냈습니다.</strong> 생성 속도도 10.7에서 22.2 tok/s로 약 2배 빨라졌습니다.</li>
+      <li><strong>속도가 중요하면 0.6B가 여전히 좋은 선택입니다.</strong> 정확도 차이는 1건이고 생성 속도는 4B 3bit의 약 2.6배입니다.</li>
+      <li><strong>어려운 케이스에서는 원본 모델이 앞섭니다.</strong> 테스트 25~32번에서 4B bf16은 5/8을 맞혔고, 4B 3bit QLoRA는 1/8, 0.6B는 0/8이었습니다. 3bit QLoRA와 0.6B는 맞힌 케이스도 거의 같아, 현재는 모델 크기보다 학습 데이터가 성능의 상한을 정하고 있는 것으로 보입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>한계</h2>
+    <ul class="clean prose">
+      <li>테스트가 32건이라 1~3건 차이는 통계적으로 구분되지 않습니다. 3bit가 4bit보다 높게 나온 것도 노이즈로 봅니다.</li>
+      <li>단일 작업, 단일 모델 계열(Qwen3), 단일 seed 결과입니다.</li>
+      <li>MLX affine 양자화만 다뤘습니다. Ollama GGUF(Q4_K_M 등)에서는 결과가 다를 수 있습니다.</li>
+      <li>실습용으로 구성한 소규모 데이터이며, 운영 수준의 정확도 근거로 쓰지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>재현 방법</h2>
+    <pre class="cmd">bash scripts/run_quantization_comparison.sh        # 실험 1: 양자화 + 기본 모델 비교
+bash scripts/run_quantization_lora_comparison.sh   # 실험 2: bf16 LoRA 이식 비교
+bash scripts/run_quantization_qlora_comparison.sh  # 실험 3: QLoRA 학습 + 비교</pre>
+    <p class="note">mlx-lm 0.31.3. 모든 모델은 로컬 캐시에서만 불러오고, 결과는 <code>outputs/mlx/quant_compare*/comparison.md</code>에 저장됩니다.</p>
+  </section>
+
+  <footer>Apple M3 Pro 18GB 통합 메모리, MLX에서 측정. 가중치 메모리는 로드된 파라미터 크기, peak는 평가 중 Metal 최대 메모리입니다.</footer>
+</main>
+
+<script>
+(function () {
+  var NS = "http://www.w3.org/2000/svg";
+  function el(name, attrs, text) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  // Chart 1: grouped bars. Base-model exact is 0 for every model.
+  var groups = [
+    { name: "0.6B bf16", vals: [0, null, 16] },
+    { name: "4B 3bit", vals: [0, 0, 17] },
+    { name: "4B 4bit", vals: [0, 10, 14] },
+    { name: "4B bf16", vals: [0, null, 17] }
+  ];
+  var colors = ["var(--base)", "var(--warn)", "var(--accent)"];
+  var bars = document.getElementById("bars");
+  var W = 800, H = 300, L = 44, R = 16, T = 16, B = 46, yMax = 20;
+  var plotW = W - L - R, plotH = H - T - B;
+  var y = function (v) { return T + plotH - (v / yMax) * plotH; };
+  [0, 5, 10, 15, 20].forEach(function (t) {
+    bars.appendChild(el("line", { x1: L, x2: W - R, y1: y(t), y2: y(t), stroke: "var(--line)", "stroke-width": 1 }));
+    bars.appendChild(el("text", { x: L - 8, y: y(t) + 4, "text-anchor": "end" }, t));
+  });
+  var gw = plotW / groups.length, bw = 30, gap = 6;
+  groups.forEach(function (g, gi) {
+    var cx = L + gw * gi + gw / 2;
+    var start = cx - (3 * bw + 2 * gap) / 2;
+    g.vals.forEach(function (v, i) {
+      var x = start + i * (bw + gap);
+      if (v === null) {
+        bars.appendChild(el("text", { x: x + bw / 2, y: y(0) - 6, "text-anchor": "middle", style: "font-size:11px" }, "–"));
+        return;
+      }
+      var h = Math.max((v / yMax) * plotH, 2);
+      bars.appendChild(el("rect", { x: x, y: y(0) - h, width: bw, height: h, rx: 2, fill: colors[i] }));
+      bars.appendChild(el("text", { x: x + bw / 2, y: y(0) - h - 6, "text-anchor": "middle", "class": "val" }, v));
+    });
+    bars.appendChild(el("text", { x: cx, y: H - B + 22, "text-anchor": "middle", "class": "lbl" }, g.name));
+  });
+  bars.appendChild(el("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), stroke: "var(--muted)", "stroke-width": 1 }));
+
+  // Chart 2: memory (log x) vs exact.
+  var pts = [
+    { name: "0.6B bf16 + LoRA", gb: 1.19, ex: 16, c: "var(--small)", dx: -6, dy: 26, anchor: "start" },
+    { name: "4B 3bit + QLoRA", gb: 1.77, ex: 17, c: "var(--accent)", dx: 0, dy: -14, anchor: "middle" },
+    { name: "4B 4bit + QLoRA", gb: 2.27, ex: 14, c: "var(--accent)", dx: 12, dy: 4, anchor: "start" },
+    { name: "4B bf16 + LoRA", gb: 8.05, ex: 17, c: "var(--base)", dx: -12, dy: -14, anchor: "end" }
+  ];
+  var sc = document.getElementById("scatter");
+  var W2 = 800, H2 = 320, L2 = 44, R2 = 24, T2 = 20, B2 = 48;
+  var pw = W2 - L2 - R2, ph = H2 - T2 - B2;
+  var xMin = Math.log(1), xMaxL = Math.log(10), yMin2 = 10, yMax2 = 20;
+  var sx = function (g) { return L2 + (Math.log(g) - xMin) / (xMaxL - xMin) * pw; };
+  var sy = function (v) { return T2 + ph - (v - yMin2) / (yMax2 - yMin2) * ph; };
+  [10, 12, 14, 16, 18, 20].forEach(function (t) {
+    sc.appendChild(el("line", { x1: L2, x2: W2 - R2, y1: sy(t), y2: sy(t), stroke: "var(--line)", "stroke-width": 1 }));
+    sc.appendChild(el("text", { x: L2 - 8, y: sy(t) + 4, "text-anchor": "end" }, t));
+  });
+  [1, 2, 4, 8].forEach(function (g) {
+    sc.appendChild(el("line", { x1: sx(g), x2: sx(g), y1: T2, y2: T2 + ph, stroke: "var(--line)", "stroke-width": 1 }));
+    sc.appendChild(el("text", { x: sx(g), y: T2 + ph + 18, "text-anchor": "middle" }, g + " GB"));
+  });
+  sc.appendChild(el("text", { x: L2 + pw / 2, y: H2 - 6, "text-anchor": "middle" }, "가중치 메모리 (로그 스케일)"));
+  sc.appendChild(el("text", { x: 12, y: T2 + ph / 2, "text-anchor": "middle", transform: "rotate(-90 12 " + (T2 + ph / 2) + ")" }, "exact (/32)"));
+  pts.forEach(function (p) {
+    var cx = sx(p.gb), cy = sy(p.ex);
+    sc.appendChild(el("circle", { cx: cx, cy: cy, r: 7, fill: p.c, stroke: "var(--surface)", "stroke-width": 2 }));
+    sc.appendChild(el("text", { x: cx + p.dx, y: cy + p.dy, "text-anchor": p.anchor, "class": "lbl" }, p.name + "  " + p.ex));
+  });
+})();
+</script>
+
+</body></html>
